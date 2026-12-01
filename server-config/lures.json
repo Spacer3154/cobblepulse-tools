@@ -1,0 +1,673 @@
+{
+  "settings": {
+    "require_accessory_slot": true,
+    "tick_interval": 20,
+    "durations_seconds": {
+      "strong": 600,
+      "weak": 300
+    },
+    "empty_pendants": {
+      "strong": "cobblepulse_tools:empty_gold_pendant",
+      "weak": "cobblepulse_tools:empty_silver_pendant"
+    },
+    "warn_seconds": 30
+  },
+  "lures": {
+    "type_normal_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "normal",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_fire_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "fire",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_water_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "water",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_electric_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "electric",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_grass_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "grass",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_ice_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "ice",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_fighting_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "fighting",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_poison_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "poison",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_ground_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "ground",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_flying_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "flying",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_psychic_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "psychic",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_bug_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "bug",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_rock_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "rock",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_ghost_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "ghost",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_dragon_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "dragon",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_dark_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "dark",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_steel_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "steel",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_fairy_weak": {
+      "category": "type",
+      "tier": "weak",
+      "target": "fairy",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_monster_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "monster",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_water_1_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "water_1",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_water_2_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "water_2",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_water_3_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "water_3",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_bug_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "bug",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_flying_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "flying",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_field_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "field",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_fairy_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "fairy",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_grass_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "grass",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_human_like_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "human_like",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_mineral_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "mineral",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_amorphous_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "amorphous",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_ditto_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "ditto",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "egg_group_dragon_weak": {
+      "category": "egg_group",
+      "tier": "weak",
+      "target": "dragon",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "ev_hp_weak": {
+      "category": "ev",
+      "tier": "weak",
+      "target": "hp",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "ev_atk_weak": {
+      "category": "ev",
+      "tier": "weak",
+      "target": "atk",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "ev_def_weak": {
+      "category": "ev",
+      "tier": "weak",
+      "target": "def",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "ev_spa_weak": {
+      "category": "ev",
+      "tier": "weak",
+      "target": "spa",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "ev_spd_weak": {
+      "category": "ev",
+      "tier": "weak",
+      "target": "spd",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "ev_spe_weak": {
+      "category": "ev",
+      "tier": "weak",
+      "target": "spe",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "hidden_ability_weak": {
+      "category": "hidden_ability",
+      "tier": "weak",
+      "target": "hidden_ability",
+      "enabled": true,
+      "allow_repair": true,
+      "bonus_chance": 0.013
+    },
+    "shiny_weak": {
+      "category": "shiny",
+      "tier": "weak",
+      "target": "shiny",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.3
+    },
+    "boss_weak": {
+      "category": "boss",
+      "tier": "weak",
+      "target": "boss",
+      "enabled": true,
+      "allow_repair": true,
+      "multiplier": 1.25
+    },
+    "type_normal_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "normal",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_fire_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "fire",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_water_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "water",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_electric_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "electric",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_grass_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "grass",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_ice_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "ice",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_fighting_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "fighting",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_poison_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "poison",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_ground_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "ground",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_flying_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "flying",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_psychic_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "psychic",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_bug_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "bug",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_rock_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "rock",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_ghost_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "ghost",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_dragon_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "dragon",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_dark_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "dark",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_steel_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "steel",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "type_fairy_strong": {
+      "category": "type",
+      "tier": "strong",
+      "target": "fairy",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_monster_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "monster",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_water_1_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "water_1",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_water_2_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "water_2",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_water_3_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "water_3",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_bug_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "bug",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_flying_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "flying",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_field_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "field",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_fairy_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "fairy",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_grass_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "grass",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_human_like_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "human_like",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_mineral_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "mineral",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_amorphous_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "amorphous",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_ditto_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "ditto",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "egg_group_dragon_strong": {
+      "category": "egg_group",
+      "tier": "strong",
+      "target": "dragon",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "ev_hp_strong": {
+      "category": "ev",
+      "tier": "strong",
+      "target": "hp",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "ev_atk_strong": {
+      "category": "ev",
+      "tier": "strong",
+      "target": "atk",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "ev_def_strong": {
+      "category": "ev",
+      "tier": "strong",
+      "target": "def",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "ev_spa_strong": {
+      "category": "ev",
+      "tier": "strong",
+      "target": "spa",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "ev_spd_strong": {
+      "category": "ev",
+      "tier": "strong",
+      "target": "spd",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "ev_spe_strong": {
+      "category": "ev",
+      "tier": "strong",
+      "target": "spe",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 2.5
+    },
+    "hidden_ability_strong": {
+      "category": "hidden_ability",
+      "tier": "strong",
+      "target": "hidden_ability",
+      "enabled": true,
+      "allow_repair": false,
+      "bonus_chance": 0.018
+    },
+    "shiny_strong": {
+      "category": "shiny",
+      "tier": "strong",
+      "target": "shiny",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 1.8
+    },
+    "boss_strong": {
+      "category": "boss",
+      "tier": "strong",
+      "target": "boss",
+      "enabled": true,
+      "allow_repair": false,
+      "multiplier": 1.75
+    }
+  }
+}

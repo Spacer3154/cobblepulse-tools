@@ -1,0 +1,10 @@
+cobblemon: 1.8.4F (deps requises : ['P7dR8mSH'])
+fabric-api: 0.116.18+1.21.1 (deps requises : [])
+fabric-language-kotlin: 1.14.2+kotlin.2.4.21 (deps requises : [])
+luckperms: v5.4.140-fabric (deps requises : [])
+cobblemon-mega-showdown: 1.4+1.8.4+1.21.1-release (deps requises : ['lhGA9TYQ', 'MdwFAVRL', 'ccKDOlHs', 'jtmvUHXj', 'P7dR8mSH'])
+architectury-api: 13.0.12+fabric (deps requises : ['P7dR8mSH'])
+cobblemon: 1.8.4F (deps requises : ['P7dR8mSH'])
+owo-lib: 0.13.0-alpha.15.1+1.21 (deps requises : ['P7dR8mSH'])
+accessories: 1.1.0-beta.54+1.21.1 (deps requises : ['ccKDOlHs', 'P7dR8mSH'])
+ci-libs/accessories.jar <- accessories-fabric-1.1.0-beta.54+1.21.1.jar

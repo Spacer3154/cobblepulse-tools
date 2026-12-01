@@ -1,0 +1,124 @@
+{
+ "picks": [
+  {
+   "slug": "cobblemon",
+   "version": "1.8.4F",
+   "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+   "filename": "Cobblemon-fabric-1.8.4+1.21.1.jar"
+  },
+  {
+   "slug": "fabric-api",
+   "version": "0.116.18+1.21.1",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
+   "filename": "fabric-api-0.116.18+1.21.1.jar"
+  },
+  {
+   "slug": "fabric-language-kotlin",
+   "version": "1.14.2+kotlin.2.4.21",
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+   "filename": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar"
+  },
+  {
+   "slug": "luckperms",
+   "version": "v5.4.140-fabric",
+   "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/l47d4ZWk/LuckPerms-Fabric-5.4.140.jar",
+   "filename": "LuckPerms-Fabric-5.4.140.jar"
+  },
+  {
+   "slug": "cobblemon-mega-showdown",
+   "version": "1.4+1.8.4+1.21.1-release",
+   "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
+   "filename": "mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar"
+  },
+  {
+   "slug": "architectury-api",
+   "version": "13.0.12+fabric",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar",
+   "filename": "architectury-13.0.12-fabric.jar"
+  },
+  {
+   "slug": "owo-lib",
+   "version": "0.13.0-alpha.15.1+1.21",
+   "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/7B3jQilk/owo-lib-0.13.0-alpha.15.1%2B1.21.jar",
+   "filename": "owo-lib-0.13.0-alpha.15.1+1.21.jar"
+  },
+  {
+   "slug": "accessories",
+   "version": "1.1.0-beta.54+1.21.1",
+   "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
+   "filename": "accessories-fabric-1.1.0-beta.54+1.21.1.jar"
+  }
+ ],
+ "versions": {
+  "cobblemon": [
+   "1.8.4F",
+   "1.8.3F",
+   "1.8.2",
+   "1.8.1",
+   "1.8.0",
+   "1.7.3",
+   "1.7.2",
+   "1.7.1"
+  ],
+  "fabric-api": [
+   "0.116.18+1.21.1",
+   "0.116.17+1.21.1",
+   "0.116.16+1.21.1",
+   "0.116.15+1.21.1",
+   "0.116.14+1.21.1",
+   "0.116.13+1.21.1",
+   "0.116.12+1.21.1",
+   "0.116.11+1.21.1"
+  ],
+  "fabric-language-kotlin": [
+   "1.14.2+kotlin.2.4.21",
+   "1.14.1+kotlin.2.4.20",
+   "1.14.0+kotlin.2.4.20",
+   "1.13.14+kotlin.2.4.20",
+   "1.13.13+kotlin.2.4.10",
+   "1.13.12+kotlin.2.4.0",
+   "1.13.11+kotlin.2.3.21",
+   "1.13.10+kotlin.2.3.20"
+  ],
+  "luckperms": [
+   "v5.4.140-fabric",
+   "v5.4.139-fabric"
+  ],
+  "cobblemon-mega-showdown": [
+   "1.4+1.8.4+1.21.1-release",
+   "1.3.3+1.8.4+1.21.1-release",
+   "1.3.2+1.8.2+1.21.1-release",
+   "1.3.1+1.8.2+1.21.1-release",
+   "1.3.1+1.8.2+1.21.1-release",
+   "1.3.1+1.8.2+1.21.1-release",
+   "1.3.1+1.8.2+1.21.1-release",
+   "1.3.0+1.8.2+1.21.1-hotfix"
+  ],
+  "architectury-api": [
+   "13.0.12+fabric",
+   "13.0.11+fabric",
+   "13.0.8+fabric",
+   "13.0.6+fabric"
+  ],
+  "owo-lib": [
+   "0.13.0-alpha.15.1+1.21",
+   "0.13.0-alpha.15+1.21",
+   "0.12.15.4+1.21",
+   "0.12.15.2+1.21",
+   "0.12.15.1+1.21",
+   "0.12.15+1.21",
+   "0.12.14+1.21",
+   "0.12.13+1.21"
+  ],
+  "accessories": [
+   "1.1.0-beta.54+1.21.1",
+   "1.1.0-beta.53+1.21.1",
+   "1.1.0-beta.52+1.21.1",
+   "1.1.0-beta.51+1.21.1",
+   "1.1.0-beta.50+1.21.1",
+   "1.1.0-beta.48+1.21.1",
+   "1.1.0-beta.47+1.21.1",
+   "1.1.0-beta.46+1.21.1"
+  ]
+ }
+}

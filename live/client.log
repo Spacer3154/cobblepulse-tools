@@ -1,0 +1,452 @@
+[  ..  ] Loading version fabric-1.21.1-0.19.5... [  OK  ] Loaded version fabric-1.21.1-0.19.5     
+[  ..  ] Loading version 1.21.1... [  OK  ] Loaded version 1.21.1     
+[  ..  ] Loading java...[  OK  ] Loaded custom java 
+[  OK  ] Checked version jar
+[  ..  ] Checking assets version 17... [  OK  ] Checked 3913 assets version 17
+[  ..  ] Checking libraries...[  OK  ] Checked 64 class and 0 native libraries
+[  OK  ] Using logger client-1.12
+
+[15:47:18] [main] [INFO] Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+[15:47:18] [main] [INFO] Fabric is preparing JARs on first launch, this may take a few seconds...
+[15:47:19] [main] [WARN] Warnings were found!
+ - Mod 'CobblePulse Tools' (cobblepulse_tools) 1.1.0 recommends any version of luckperms, which is missing!
+	 - You should install any version of luckperms for the optimal experience.
+ - Mod 'CobblePulse Utils' (cobblepulse_utils) 1.6.2 recommends any version of luckperms, which is missing!
+	 - You should install any version of luckperms for the optimal experience.
+ - Mod 'CobblePulse Utils' (cobblepulse_utils) 1.6.2 recommends any version of cobbledollars, which is missing!
+	 - You should install any version of cobbledollars for the optimal experience.
+[15:47:19] [main] [INFO] Loading 92 mods:
+	- accessories 1.1.0-beta.54+1.21.1
+	- architectury 13.0.12
+	- cobblemon 1.8.4+1.21.1
+	   |-- com_ibm_icu_icu4j 71.1
+	   |-- org_graalvm_js_js 22.3.0
+	   |-- org_graalvm_regex_regex 22.3.0
+	   |-- org_graalvm_sdk_graal-sdk 22.3.0
+	   |-- org_graalvm_truffle_truffle-api 22.3.0
+	   |-- org_mongodb_mongodb-driver-core 4.10.2
+	   \-- org_mongodb_mongodb-driver-sync 4.10.2
+	- cobblepulse_tools 1.1.0
+	- cobblepulse_utils 1.6.2
+	   |-- com_electronwill_night-config_core 3.6.7
+	   |-- com_electronwill_night-config_toml 3.6.7
+	   |-- com_mysql_mysql-connector-j 8.4.0
+	   |-- com_zaxxer_hikaricp 5.1.0
+	   \-- org_xerial_sqlite-jdbc 3.46.1.3
+	- fabric-api 0.116.18+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-blockrenderlayer-v1 1.1.52+0af3f5a719
+	   |-- fabric-client-tags-api-v1 1.2.0+1eb36c0719
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.7+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.1+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.0+467044f319
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-key-binding-api-v1 1.0.47+0af3f5a719
+	   |-- fabric-keybindings-v0 0.2.45+df3654b319
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-model-loading-api-v1 2.1.0+b4d813fc19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-renderer-api-v1 3.4.1+b4d813fc19
+	   |-- fabric-renderer-indigo 1.7.1+c705a49c19
+	   |-- fabric-renderer-registries-v1 3.2.71+df3654b319
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-rendering-v0 1.1.74+df3654b319
+	   |-- fabric-rendering-v1 5.2.1+f44c2eea19
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-api-v1 2.0.26+639b4c0719
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-sound-api-v1 1.0.23+6573ed8c19
+	   |-- fabric-tag-api-v1 1.3.0+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabric-language-kotlin 1.14.2+kotlin.2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.4.21
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.33.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.9.1
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.9.1
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.11.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.11.0
+	- fabricloader 0.19.5
+	   \-- mixinextras 0.5.5
+	- java 21
+	- mega_showdown 1.4+1.8.4+1.21.1-release
+	- minecraft 1.21.1
+	- owo 0.13.0-alpha.15.1+1.21
+	   |-- blue_endless_jankson 1.2.2
+	   |-- io_wispforest_endec 0.1.5.1
+	   |-- io_wispforest_endec_gson 0.1.3.1
+	   |-- io_wispforest_endec_jankson 0.1.3.1
+	   \-- io_wispforest_endec_netty 0.1.2
+[15:47:19] [main] [INFO] SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[15:47:20] [main] [WARN] Error loading class: juuxel/adorn/block/variant/BlockVariantSets (java.lang.ClassNotFoundException: juuxel/adorn/block/variant/BlockVariantSets)
+[15:47:20] [main] [WARN] @Mixin target juuxel.adorn.block.variant.BlockVariantSets was not found mixins.cobblemon-common.json:invoker.AdornRegisterInvoker from mod cobblemon
+[15:47:20] [main] [WARN] Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[15:47:20] [main] [WARN] @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[15:47:20] [main] [WARN] Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[15:47:20] [main] [INFO] Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[15:47:21] [Datafixer Bootstrap] [INFO] 226 Datafixer optimizations took 315 milliseconds
+[15:47:25] [main] [WARN] Unrecognized user type: 
+[15:47:26] [Render thread] [INFO] Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:47:26] [Render thread] [INFO] Setting user: ToolsTest
+[15:47:26] [Render thread] [INFO] Registering Listeners!
+[15:47:26] [Render thread] [INFO] Booting LaxPermissionValidator, permissions will be checked using Minecrafts permission level system, see https://minecraft.wiki/w/Permission_level
+[15:47:26] [Render thread] [INFO] Launching Cobblemon 1.8.4 
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:pokemon
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:empty_pokeball
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:boat
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:chest_boat
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:poke_bobber
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:generic_bedrock
+[15:47:27] [Render thread] [ERROR] No data fixer registered for cobblemon:npc
+[15:47:28] [Render thread] [INFO] Starting the Best Spawner...
+[15:47:28] [Render thread] [INFO] Loaded 7 spawning condition types.
+[15:47:28] [Render thread] [INFO] Loaded 6 spawnable position types.
+[15:47:28] [Render thread] [INFO] Loaded 4 spawn detail types.
+[15:47:28] [Cobblemon Showdown] [INFO] Starting showdown service...
+[15:47:29] [Cobblemon Showdown] [INFO] MegaShowdown config not found, creating default.
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/moves.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/sim/battle-actions.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/sim/battle.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/sim/pokemon.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/abilities.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/sim/side.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/conditions.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/index.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/mods/cobblemon/items.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/mods/cobblemon/conditions.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/mods/cobblemon/typechart.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/mods/cobblemon/moves.js
+[15:47:29] [Cobblemon Showdown] [INFO] Loaded fallback file: ./showdown/data/mods/cobblemon/abilities.js
+[15:47:29] [Cobblemon Showdown] [INFO] All files are ready!
+[15:47:30] [Cobblemon Showdown] [INFO] Showdown has been started!
+[15:47:30] [Render thread] [INFO] Note: Cobblemon data registries are only loaded once per server instance as Pokémon species are not safe to reload.
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/custom_status registry
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/showdown/moves registry
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/showdown/ability registry
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/showdown/conditions registry
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/showdown/held_items registry
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/showdown/typecharts registry
+[15:47:30] [Render thread] [INFO] Registered the mega_showdown:mega_showdown/showdown/scripts registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:molang registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:species_features registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:global_species_features registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:species_feature_assignments registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:action_effects registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:moves registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:moveset_builders registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:abilities registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:behaviours registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:marks registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:species registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:species_additions registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:pokeballs registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:properties_tab_completion registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:party_pools registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:party_compositions registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:spawn_detail_presets registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:spawn_rules registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:mechanics registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:bag_items registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:held_items registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:dialogues registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:natural_materials registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:fossils registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:npc_preset registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:npc registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:dex_entries registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:dex_entry_additions registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:dexes registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:dex_additions registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:cosmetic_items registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:callbacks registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:unlockable_pc_box_wallpapers registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:starters registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:spawn_pool_world registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:pokerods registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:berries registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:habitat_pools registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:seasonings registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:pokemon_interactions registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:spawn_bait_effects registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:ride_settings registry
+[15:47:30] [Render thread] [INFO] Registered the cobblemon:technical_machines registry
+[15:47:31] [Render thread] [INFO] [CobblePulse-Tools] 82 leurres prêts (emplacement Accessories « cobblepulse_lure »)
+[15:47:31] [Render thread] [INFO] [CobblePulse-Tools] Movement Plate, Stick Plate et Baguette d'édition prêtes (vitesse des plaques : 0.6)
+[15:47:31] [Render thread] [INFO] Registering C2S receiver with id mega_showdown:mega_evo
+[15:47:31] [Render thread] [INFO] Registering C2S receiver with id mega_showdown:primal_evo
+[15:47:31] [Render thread] [INFO] Registering C2S receiver with id mega_showdown:crown
+[15:47:31] [Render thread] [INFO] Registering C2S receiver with id mega_showdown:ultra_burst
+[15:47:31] [Render thread] [INFO] Registering C2S receiver with id mega_showdown:secret_sword_move_swap
+[15:47:31] [Render thread] [INFO] yes this is a tip
+[15:47:31] [Render thread] [INFO] Registering S2C receiver with id architectury:spawn_entity_packet
+[15:47:31] [Render thread] [INFO] Initializing Cobblemon client
+[15:47:31] [Render thread] [INFO] Registering Pokémon renderer
+[15:47:31] [Render thread] [INFO] Registering PokéBall renderer
+[15:47:31] [Render thread] [INFO] Registering Boat renderer
+[15:47:31] [Render thread] [INFO] Registering Boat with Chest renderer
+[15:47:31] [Render thread] [INFO] Registering Generic Bedrock renderer
+[15:47:31] [Render thread] [INFO] Registering Generic Bedrock Entity renderer
+[15:47:31] [Render thread] [INFO] Registering PokeRod Bobber renderer
+[15:47:31] [Render thread] [INFO] Registering NPC renderer
+[15:47:31] [Render thread] [INFO] Registering custom BuiltinItemRenderers
+[15:47:31] [Render thread] [INFO] [CobblePulse-Utils] Client initialise
+[15:47:31] [Render thread] [INFO] [Indigo] Registering Indigo renderer!
+[15:47:31] [Render thread] [INFO] Registering S2C receiver with id mega_showdown:interaction_wheel_packet
+[15:47:31] [Render thread] [INFO] Registering S2C receiver with id mega_showdown:config_sync
+[15:47:31] [Render thread] [INFO] Registering S2C receiver with id mega_showdown:battle_state
+[15:47:31] [Render thread] [INFO] Registering S2C receiver with id mega_showdown:effectiveness_sync
+[15:47:31] [Render thread] [INFO] Backend library: LWJGL version 3.3.3-snapshot
+[15:47:35] [Render thread] [ERROR] Error while loading the narrator
+com.mojang.text2speech.Narrator$InitializeException: Failed to load library flite
+	at knot//com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:69)
+	at knot//com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18)
+	at knot//com.mojang.text2speech.Narrator.getNarrator(Narrator.java:41)
+	at knot//net.minecraft.class_333.<init>(class_333.java:19)
+	at knot//net.minecraft.class_310.<init>(class_310.java:675)
+	at knot//net.minecraft.client.main.Main.main(Main.java:239)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+Caused by: java.lang.UnsatisfiedLinkError: Unable to load library 'flite':
+libflite.so: cannot open shared object file: No such file or directory
+libflite.so: cannot open shared object file: No such file or directory
+Native library (linux-x86-64/libflite.so) not found in resource path (/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/ibm/icu/icu4j/73.2/icu4j-73.2.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/authlib/6.0.54/authlib-6.0.54.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/logging/1.2.7/logging-1.2.7.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/commons-codec/commons-codec/1.16.0/commons-codec-1.16.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/joml/joml/1.10.5/joml-1.10.5.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/versions/fabric-1.21.1-0.19.5/fabric-1.21.1-0.19.5.jar)
+	at knot//com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:325)
+	at knot//com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:481)
+	at knot//com.sun.jna.NativeLibrary.getInstance(NativeLibrary.java:423)
+	at knot//com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:67)
+	... 8 more
+	Suppressed: java.lang.UnsatisfiedLinkError: libflite.so: cannot open shared object file: No such file or directory
+		at knot//com.sun.jna.Native.open(Native Method)
+		at knot//com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:213)
+		... 11 more
+	Suppressed: java.lang.UnsatisfiedLinkError: libflite.so: cannot open shared object file: No such file or directory
+		at knot//com.sun.jna.Native.open(Native Method)
+		at knot//com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:226)
+		... 11 more
+	Suppressed: java.io.IOException: Native library (linux-x86-64/libflite.so) not found in resource path (/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/ibm/icu/icu4j/73.2/icu4j-73.2.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/authlib/6.0.54/authlib-6.0.54.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/logging/1.2.7/logging-1.2.7.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/commons-codec/commons-codec/1.16.0/commons-codec-1.16.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/commons/commons-compress/1.26.0/commons-compress-1.26.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/joml/joml/1.10.5/joml-1.10.5.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-linux.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/libraries/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-prod-client/versions/fabric-1.21.1-0.19.5/fabric-1.21.1-0.19.5.jar)
+		at knot//com.sun.jna.Native.extractFromResourcePath(Native.java:1141)
+		at knot//com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:297)
+		... 11 more
+[15:47:35] [Render thread] [INFO] Reloading ResourceManager: vanilla, fabric, accessories, cobblemon, cobblepulse_tools, cobblepulse_utils, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-view-api-v2, fabric-blockrenderlayer-v1, fabric-client-tags-api-v1, fabric-command-api-v1, fabric-command-api-v2, fabric-commands-v0, fabric-content-registries-v0, fabric-convention-tags-v1, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-item-group-api-v1, fabric-key-binding-api-v1, fabric-keybindings-v0, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v2, fabric-loot-api-v3, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-renderer-registries-v1, fabric-rendering-data-attachment-v1, fabric-rendering-fluids-v1, fabric-rendering-v0, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-screen-api-v1, fabric-screen-handler-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, mega_showdown, owo, cobblemon:regionbiasforms, cobblemon:gyaradosjump
+[15:47:35] [Render thread] [INFO] Loaded 37 custom rendering entries
+[15:47:35] [Render thread] [INFO] Loaded 9 custom layer data
+[15:47:35] [Render thread] [INFO] Loaded 19 custom tera map
+[15:47:35] [Worker-Main-1] [INFO] Found unifont_all_no_pua-15.1.05.hex, loading
+[15:47:36] [Worker-Main-1] [INFO] Found unifont_jp_patch-15.1.05.hex, loading
+[15:47:36] [Worker-Main-3] [WARN] Texture cobblemon:item/fishing/bobber_hook with size 8x8 limits mip level from 4 to 3
+[15:47:36] [Worker-Main-3] [WARN] minecraft:textures/atlas/blocks.png: dropping miplevel from 4 to 3, because of minimum power of two: 8
+[15:47:39] [Render thread] [WARN] Missing sound for event: minecraft:item.goat_horn.play
+[15:47:39] [Render thread] [WARN] Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[15:47:39] [Render thread] [ERROR] Error starting SoundSystem. Turning off sounds & music
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at knot//net.minecraft.class_4225.method_38501(class_4225.java:302)
+	at knot//net.minecraft.class_4225.method_19661(class_4225.java:154)
+	at knot//net.minecraft.class_1140.method_4846(class_1140.java:116)
+	at knot//net.minecraft.class_1140.method_4837(class_1140.java:106)
+	at knot//net.minecraft.class_1144.method_18182(class_1144.java:128)
+	at knot//net.minecraft.class_1144.method_18788(class_1144.java:42)
+	at knot//net.minecraft.class_4080.method_18790(class_4080.java:13)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482)
+	at knot//net.minecraft.class_4014.method_18365(class_4014.java:69)
+	at knot//net.minecraft.class_1255.method_18859(class_1255.java:162)
+	at knot//net.minecraft.class_4093.method_18859(class_4093.java:23)
+	at knot//net.minecraft.class_1255.method_16075(class_1255.java:136)
+	at knot//net.minecraft.class_1255.method_5383(class_1255.java:121)
+	at knot//net.minecraft.class_310.method_1523(class_310.java:1240)
+	at knot//net.minecraft.class_310.method_1514(class_310.java:882)
+	at knot//net.minecraft.client.main.Main.main(Main.java:256)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[15:47:39] [Render thread] [INFO] Created: 2048x1024x3 minecraft:textures/atlas/blocks.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[15:47:39] [Render thread] [WARN] Method overwrite conflict for getChildren in accessories-common.mixins.json:client.ModelPartAccessor from mod accessories, previously written by com.cobblemon.mod.common.mixin.client.ModelPartMixin. Skipping method.
+[15:47:39] [Render thread] [INFO] Created: 4096x2048x0 minecraft:textures/atlas/particles.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[15:47:39] [Render thread] [INFO] Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[15:47:39] [Render thread] [WARN] Shader cobblemon:particle_add could not find sampler named Sampler2 in the specified shader program.
+[15:47:39] [Render thread] [WARN] Shader cobblemon:particle_cutout could not find sampler named Sampler2 in the specified shader program.
+[15:47:39] [Render thread] [WARN] Shader rendertype_entity_cutout could not find uniform named IViewRotMat in the specified shader program.
+[15:47:39] [Render thread] [WARN] Shader rendertype_entity_translucent could not find uniform named IViewRotMat in the specified shader program.
+[15:47:39] [Render thread] [WARN] Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[15:47:39] [Render thread] [INFO] Created: 128x128x0 cobblemon:textures/atlas/berries.png-atlas
+[15:47:39] [Render thread] [INFO] Loading assets...
+[15:47:39] [Render thread] [INFO] Loading particle effects...
+[15:47:40] [Render thread] [INFO] Loaded 1460 particle effects
+[15:47:40] [Render thread] [INFO] Loading animations...
+[15:47:44] [Render thread] [INFO] Loaded 12148 animations from 1284 animation groups
+[15:47:44] [Render thread] [INFO] Loading varying Bedrock assets...
+[15:47:45] [Render thread] [INFO] Loaded 1506 models.
+[15:47:45] [Render thread] [INFO] Loaded 1352 posers.
+[15:47:45] [Render thread] [INFO] Loaded 4577 variations.
+[15:47:45] [Render thread] [INFO] Loaded 72 berry models
+[15:47:45] [Render thread] [INFO] Loaded 6 misc models
+[15:47:45] [Render thread] [INFO] Loaded assets
+[15:47:46] [Render thread] [INFO] Connecting to 127.0.0.1, 25565
+[15:47:50] [Render thread] [WARN] It seems the given player has no slots bound to it within a init call, is that desired?
+[15:47:50] [Render thread] [INFO] Applying server overrides
+[15:47:50] [Render thread] [INFO] Responding with client values
+[15:47:50] [Render thread] [INFO] Loaded 168 marks
+[15:47:51] [Render thread] [INFO] Loaded 15 fossils
+[15:47:51] [Render thread] [INFO] Loaded 70 berries
+[15:47:51] [Render thread] [INFO] Loaded 2 advancements
+[15:47:51] [Render thread] [INFO] [CobblePulse-Tools][livetest] connecté, début dans 10 s
+[15:48:02] [Render thread] [INFO] [System] [CHAT] Changement de votre propre mode de jeu en Mode Créatif
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Les 6 chunks dans la dimension minecraft:overworld de [187, 187] à [189, 188] sont maintenant marqués comme étant forcés de charger
+[15:48:08] [Render thread] [INFO] [System] [CHAT] ToolsTest s'est fait téléporter en 3000.500000, 303.000000, 3000.500000
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Remplissage de 595 bloc(s)
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Aucun bloc n'a été rempli
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3000, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3001, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3002, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3003, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3004, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3005, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3020, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3021, 301, 3000 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3021, 301, 3001 a été modifié
+[15:48:08] [Render thread] [INFO] [System] [CHAT] Le bloc en 3020, 301, 3001 a été modifié
+[15:48:10] [Render thread] [INFO] [System] [CHAT] ToolsTest s'est fait téléporter en 3000.500000, 301.070000, 3000.500000
+[15:48:12] [Render thread] [INFO] [CobblePulse-Tools][livetest] plaques : x=3005.30 y=301.06 z=3000.50
+[15:48:14] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS joueur_pousse_puis_arrete - x=3005.30 y=301.06 z=3000.50
+[15:48:14] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_01_plaques
+[15:48:16] [Render thread] [INFO] [System] [CHAT] ToolsTest s'est fait téléporter en 3020.500000, 301.070000, 3000.500000
+[15:48:20] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS boucle_arretee_pour_le_joueur - x=3020.71 y=301.06 z=3000.93
+[15:48:22] [Render thread] [INFO] [System] [CHAT] Don de 8 [Movement Plate] à ToolsTest
+[15:48:22] [Render thread] [INFO] [System] [CHAT] Le bloc en 3014, 301, 3006 a été modifié
+[15:48:22] [Render thread] [INFO] [System] [CHAT] ToolsTest s'est fait téléporter en 3010.500000, 301.000000, 3006.500000
+[15:48:26] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS pose_dans_le_sens_du_regard - Block{cobblepulse_tools:movement_plate}[facing=east,waterlogged=false]
+[15:48:28] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS pose_refusee_si_boucle - Block{minecraft:air}
+[15:48:28] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_02_pose
+[15:48:30] [cobblemon Datafixer Bootstrap] [INFO] 6 Datafixer optimizations took 2 milliseconds
+[15:48:30] [Render thread] [INFO] [System] [CHAT] ToolsTest a reçu Pikachu.
+[15:48:34] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS editeur_equipe_ouvert - party
+[15:48:34] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_03_editeur_general
+[15:48:36] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_04_editeur_stats
+[15:48:38] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS capacites_apprenables - 86
+[15:48:38] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_05_editeur_capacites
+[15:48:40] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_06_editeur_divers
+[15:48:42] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS edition_equipe_appliquee - 42 shiny=true [✔ niveau → 42, chromatique]
+[15:48:42] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_07_editeur_applique
+[15:48:44] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS valeur_refusee_affichee - [✖ Niveau 999 hors limites (1 à 100)]
+[15:48:46] [Render thread] [INFO] [System] [CHAT] [Tools] Baguette d'édition donnée à ToolsTest.
+[15:48:46] [Render thread] [INFO] [System] [CHAT] ToolsTest s'est fait téléporter en 3005.500000, 301.000000, 3008.500000
+[15:48:50] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS pokemon_sauvage_present - [Pikachu@3005,301,3008 owner=null]
+[15:48:52] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS baguette_ouvre_l_editeur - wild
+[15:48:54] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS sauvage_modifie_visible - [✔ espèce → Raichu]
+[15:48:54] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_08_baguette_sauvage
+[15:48:58] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS clic_dans_le_vide_ouvre_mon_equipe - PartyScreen
+[15:48:58] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_10_mon_equipe
+[15:49:00] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS import_showdown_emplacement - Garchomp [✔ emplacement 2 : Garchomp nv. 50]
+[15:49:02] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS import_showdown_equipe - [✔ emplacement 3 : Gholdengo nv. 70, emplacement 4 : Dragapult nv. 70]
+[15:49:02] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_11_equipe_importee
+[15:49:04] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_12_fenetre_showdown
+[15:49:06] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS equipe_vers_editeur - party
+[15:49:06] [Render thread] [FATAL] Error executing task on Client
+java.lang.NullPointerException
+	at knot//com.cobblemon.mod.common.api.events.pokemon.HeldItemEvent$Post.getContext(HeldItemEvent.java:75)
+	at knot//com.cobblemon.mod.common.events.CallbackHandler.setup$lambda$45(CallbackHandler.java:70)
+	at knot//com.cobblemon.mod.common.api.reactive.ObservableSubscription.handle(ObservableSubscription.java:16)
+	at knot//com.cobblemon.mod.common.api.reactive.SimpleObservable.emit(SimpleObservable.java:39)
+	at knot//com.cobblemon.mod.common.pokemon.Pokemon.swapHeldItem(Pokemon.java:2579)
+	at knot//com.cobblemon.mod.common.pokemon.Pokemon.swapHeldItem$default(Pokemon.java:1290)
+	at knot//com.cobblemon.mod.common.net.messages.client.pokemon.update.HeldItemUpdatePacket.set(HeldItemUpdatePacket.java:26)
+	at knot//com.cobblemon.mod.common.net.messages.client.pokemon.update.HeldItemUpdatePacket.set(HeldItemUpdatePacket.java:18)
+	at knot//com.cobblemon.mod.common.net.messages.client.pokemon.update.SingleUpdatePacket.applyToPokemon(SingleUpdatePacket.java:32)
+	at knot//com.cobblemon.mod.common.client.net.pokemon.update.PokemonUpdatePacketHandler.handle(PokemonUpdatePacketHandler.java:17)
+	at knot//com.cobblemon.mod.common.client.net.pokemon.update.PokemonUpdatePacketHandler.handle(PokemonUpdatePacketHandler.java:15)
+	at knot//com.cobblemon.mod.fabric.net.FabricPacketInfo.registerClientHandler$lambda$0(FabricPacketInfo.kt:44)
+	at knot//net.fabricmc.fabric.impl.networking.client.ClientPlayNetworkAddon.lambda$receive$0(ClientPlayNetworkAddon.java:73)
+	at knot//net.minecraft.class_1255.method_18859(class_1255.java:162)
+	at knot//net.minecraft.class_4093.method_18859(class_4093.java:23)
+	at knot//net.minecraft.class_1255.method_16075(class_1255.java:136)
+	at knot//net.minecraft.class_1255.method_5383(class_1255.java:121)
+	at knot//net.minecraft.class_310.method_1523(class_310.java:1240)
+	at knot//net.minecraft.class_310.method_1514(class_310.java:882)
+	at knot//net.minecraft.client.main.Main.main(Main.java:256)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[15:49:08] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS import_showdown_dans_l_editeur - Raichu [shiny, female, alolan] nv60 [✔ espèce → Raichu, forme → alola, niveau → 60, genre → female, nature → timid, IV hp=31 atk=0 def=31 spa=31 spd=31 spe=31, EV spa=252 spd=4 spe=252, capacités 1:thunderbolt 2:psychic 3:focusblast 4:nastyplot, objet tenu → cobblemon:leftovers, surnom → Sparky]
+[15:49:08] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS export_showdown - Sparky (Raichu-Alola) (F) @ Leftovers|Ability: Surge Surfer|Level: 60|Shiny: Yes|Happiness: 50|Dynamax Level: 0|Tera Type: Electric|EVs: 252 SpA / 4 SpD / 252 Spe|Timid Nature|IVs: 0 Atk|- Thunderbolt|- Psychic|- Focus Blast|- Nasty Plot
+[15:49:08] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_13_editeur_import
+[15:49:10] [Render thread] [INFO] [System] [CHAT] Le bloc en 3025, 300, 3008 a été modifié
+[15:49:10] [Render thread] [INFO] [System] [CHAT] Le bloc en 3025, 306, 3008 a été modifié
+[15:49:10] [Render thread] [INFO] [System] [CHAT] Le bloc en 3025, 318, 3008 a été modifié
+[15:49:10] [Render thread] [INFO] [System] [CHAT] ToolsTest s'est fait téléporter en 3025.500000, 301.000000, 3008.500000
+[15:49:14] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS ascenseur_saut_monte - x=3025.50 y=307.00 z=3008.50
+[15:49:14] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_14_ascenseur
+[15:49:16] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS ascenseur_hors_portee_reste - x=3025.50 y=307.00 z=3008.50
+[15:49:18] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS ascenseur_accroupi_descend - x=3025.50 y=301.00 z=3008.50
+[15:49:20] [Render thread] [INFO] [System] [CHAT] [Tools] Leurre Feu (fort) équipé sur ToolsTest.
+[15:49:22] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS leurre_equipe_visible_client - 1 cobblepulse_tools:lure_type_fire_strong
+[15:49:22] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS leurre_effet_statut_client - 1 11956
+[15:49:22] [Render thread] [INFO] [System] [CHAT] Changement de votre propre mode de jeu en Mode Survie
+[15:49:22] [Render thread] [INFO] [System] [CHAT] Exécution de la fonction "cpt:vitrine"
+[15:49:22] [Render thread] [INFO] Loaded 3 advancements
+[15:49:22] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_15_leurre_effet_hud
+[15:49:24] [Render thread] [ERROR] ########## GL ERROR ##########
+[15:49:24] [Render thread] [ERROR] @ Pre render
+[15:49:24] [Render thread] [ERROR] 65547: X11: Standard cursor shape unavailable
+[15:49:24] [Render thread] [ERROR] ########## GL ERROR ##########
+[15:49:24] [Render thread] [ERROR] @ Pre render
+[15:49:24] [Render thread] [ERROR] 65547: X11: Standard cursor shape unavailable
+[15:49:24] [Render thread] [ERROR] ########## GL ERROR ##########
+[15:49:24] [Render thread] [ERROR] @ Pre render
+[15:49:24] [Render thread] [ERROR] 65547: X11: Standard cursor shape unavailable
+[15:49:24] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS leurre_s_use_en_etant_porte - used=80
+[15:49:26] [Render thread] [INFO] [System] [CHAT] [Tools] Leurre Shiny (faible) équipé sur ToolsTest.
+[15:49:26] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_16_inventaire_leurres
+[15:49:28] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS leurre_shiny_porte - 1 cobblepulse_tools:lure_shiny_weak
+[15:49:28] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS leurre_fort_rendu_a_l_inventaire - 
+[15:49:31] [Render thread] [INFO] [System] [CHAT] Leurre Shiny (faible) est épuisé : un Pendentif en argent vide rejoint ton inventaire.
+[15:49:32] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS leurre_epuise_pendentif_dans_l_inventaire - emplacement=0 minecraft:air pendentifs 4 -> 5
+[15:49:32] [Render thread] [INFO] [System] [CHAT] Changement de votre propre mode de jeu en Mode Créatif
+[15:49:34] [IO-Worker-1] [INFO] [CobblePulse-Tools][livetest] capture live_09_monde
+[15:49:36] [Render thread] [INFO] [System] [CHAT] ToolsTest n'est plus opérateur du serveur
+[15:49:36] [Render thread] [INFO] [System] [CHAT] [Tools] Éditeur de Pokémon détruit : réservé au staff.
+[15:49:38] [Render thread] [INFO] [CobblePulse-Tools][livetest] PASS baguette_detruite_sans_permission - 
+[15:49:40] [Render thread] [INFO] [CobblePulse-Tools][livetest] LIVETEST SUMMARY: 27 pass, 0 fail
+[15:49:40] [Render thread] [INFO] Stopping!

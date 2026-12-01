@@ -1,0 +1,384 @@
+Downloading Minecraft server
+Installing Fabric Loader 0.19.5(1.21.1) on the server
+Downloading required files
+Downloading library org.ow2.asm:asm:9.10.1
+Downloading library org.ow2.asm:asm-analysis:9.10.1
+Downloading library org.ow2.asm:asm-commons:9.10.1
+Downloading library org.ow2.asm:asm-tree:9.10.1
+Downloading library org.ow2.asm:asm-util:9.10.1
+Downloading library net.fabricmc:sponge-mixin:0.17.4+mixin.0.8.7
+Downloading library net.fabricmc:intermediary:1.21.1
+Downloading library net.fabricmc:fabric-loader:0.19.5
+Generating server launch JAR
+Unpacking 1.21.1/server-1.21.1.jar (versions:1.21.1) to versions/1.21.1/server-1.21.1.jar
+Unpacking com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar (libraries:com.github.oshi:oshi-core:6.4.10) to libraries/com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar
+Unpacking com/google/code/gson/gson/2.10.1/gson-2.10.1.jar (libraries:com.google.code.gson:gson:2.10.1) to libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+Unpacking com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar (libraries:com.google.guava:failureaccess:1.0.1) to libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+Unpacking com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (libraries:com.google.guava:guava:32.1.2-jre) to libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar
+Unpacking com/mojang/authlib/6.0.54/authlib-6.0.54.jar (libraries:com.mojang:authlib:6.0.54) to libraries/com/mojang/authlib/6.0.54/authlib-6.0.54.jar
+Unpacking com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar (libraries:com.mojang:brigadier:1.3.10) to libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar
+Unpacking com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar (libraries:com.mojang:datafixerupper:8.0.16) to libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar
+Unpacking com/mojang/logging/1.2.7/logging-1.2.7.jar (libraries:com.mojang:logging:1.2.7) to libraries/com/mojang/logging/1.2.7/logging-1.2.7.jar
+Unpacking commons-io/commons-io/2.15.1/commons-io-2.15.1.jar (libraries:commons-io:commons-io:2.15.1) to libraries/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar
+Unpacking io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar (libraries:io.netty:netty-buffer:4.1.97.Final) to libraries/io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar
+Unpacking io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar (libraries:io.netty:netty-codec:4.1.97.Final) to libraries/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar
+Unpacking io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar (libraries:io.netty:netty-common:4.1.97.Final) to libraries/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar
+Unpacking io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar (libraries:io.netty:netty-handler:4.1.97.Final) to libraries/io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar
+Unpacking io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar (libraries:io.netty:netty-resolver:4.1.97.Final) to libraries/io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar
+Unpacking io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar (libraries:io.netty:netty-transport:4.1.97.Final) to libraries/io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar
+Unpacking io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar (libraries:io.netty:netty-transport-classes-epoll:4.1.97.Final) to libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.97.Final:linux-x86_64) to libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.97.Final:linux-aarch_64) to libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar
+Unpacking io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar (libraries:io.netty:netty-transport-native-unix-common:4.1.97.Final) to libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar
+Unpacking it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar (libraries:it.unimi.dsi:fastutil:8.5.12) to libraries/it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar
+Unpacking net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar (libraries:net.java.dev.jna:jna:5.14.0) to libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar
+Unpacking net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar (libraries:net.java.dev.jna:jna-platform:5.14.0) to libraries/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar
+Unpacking net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar (libraries:net.sf.jopt-simple:jopt-simple:5.0.4) to libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
+Unpacking org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar (libraries:org.apache.commons:commons-lang3:3.14.0) to libraries/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Unpacking org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-api:2.22.1) to libraries/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar
+Unpacking org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-core:2.22.1) to libraries/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar
+Unpacking org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-slf4j2-impl:2.22.1) to libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar
+Unpacking org/joml/joml/1.10.5/joml-1.10.5.jar (libraries:org.joml:joml:1.10.5) to libraries/org/joml/joml/1.10.5/joml-1.10.5.jar
+Unpacking org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar (libraries:org.lz4:lz4-java:1.8.0) to libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar
+Unpacking org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar (libraries:org.slf4j:slf4j-api:2.0.9) to libraries/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[15:44:36] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+[15:44:36] [main/INFO]: Fabric is preparing JARs on first launch, this may take a few seconds...
+[15:44:37] [main/WARN]: Warnings were found!
+ - Mod 'CobblePulse Utils' (cobblepulse_utils) 1.6.2 recommends any version of cobbledollars, which is missing!
+	 - You should install any version of cobbledollars for the optimal experience.
+[15:44:37] [main/INFO]: Loading 82 mods:
+	- accessories 1.1.0-beta.54+1.21.1
+	- architectury 13.0.12
+	- cobblemon 1.8.4+1.21.1
+	   |-- com_ibm_icu_icu4j 71.1
+	   |-- org_graalvm_js_js 22.3.0
+	   |-- org_graalvm_regex_regex 22.3.0
+	   |-- org_graalvm_sdk_graal-sdk 22.3.0
+	   |-- org_graalvm_truffle_truffle-api 22.3.0
+	   |-- org_mongodb_mongodb-driver-core 4.10.2
+	   \-- org_mongodb_mongodb-driver-sync 4.10.2
+	- cobblepulse_tools 1.1.0
+	- cobblepulse_utils 1.6.2
+	   |-- com_electronwill_night-config_core 3.6.7
+	   |-- com_electronwill_night-config_toml 3.6.7
+	   |-- com_mysql_mysql-connector-j 8.4.0
+	   |-- com_zaxxer_hikaricp 5.1.0
+	   \-- org_xerial_sqlite-jdbc 3.46.1.3
+	- fabric-api 0.116.18+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.7+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.1+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.0+467044f319
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-tag-api-v1 1.3.0+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabric-language-kotlin 1.14.2+kotlin.2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.4.21
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.4.21
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.33.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.9.1
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.9.1
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.11.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.11.0
+	- fabricloader 0.19.5
+	   \-- mixinextras 0.5.5
+	- java 21
+	- luckperms 5.4.140
+	   \-- fabric-permissions-api-v0 0.3.1
+	- mega_showdown 1.4+1.8.4+1.21.1-release
+	- minecraft 1.21.1
+	- owo 0.13.0-alpha.15.1+1.21
+	   |-- blue_endless_jankson 1.2.2
+	   |-- io_wispforest_endec 0.1.5.1
+	   |-- io_wispforest_endec_gson 0.1.3.1
+	   |-- io_wispforest_endec_jankson 0.1.3.1
+	   \-- io_wispforest_endec_netty 0.1.2
+[15:44:37] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/cobblepulse-tools/cobblepulse-tools/run-server/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[15:44:37] [main/WARN]: Error loading class: juuxel/adorn/block/variant/BlockVariantSets (java.lang.ClassNotFoundException: juuxel/adorn/block/variant/BlockVariantSets)
+[15:44:37] [main/WARN]: @Mixin target juuxel.adorn.block.variant.BlockVariantSets was not found mixins.cobblemon-common.json:invoker.AdornRegisterInvoker from mod cobblemon
+[15:44:37] [main/WARN]: Error loading class: net/minecraft/class_1140 (java.lang.ClassNotFoundException: net/minecraft/class_1140)
+[15:44:37] [main/WARN]: @Mixin target net.minecraft.class_1140 was not found mixins.cobblemon-fabric.json:FabricSoundEngineMixin from mod cobblemon
+[15:44:37] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[15:44:37] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[15:44:37] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[15:44:37] [main/WARN]: Error loading class: net/minecraft/class_1044 (java.lang.ClassNotFoundException: net/minecraft/class_1044)
+[15:44:37] [main/WARN]: @Mixin target net.minecraft.class_1044 was not found owo.mixins.json:ui.access.AbstractTextureAccessor from mod owo
+[15:44:37] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[15:44:43] [main/INFO]: Registering Listeners!
+[15:44:43] [main/WARN]: Error loading class: net/minecraft/class_1132 (java.lang.ClassNotFoundException: net/minecraft/class_1132)
+[15:44:43] [main/INFO]: Booting LaxPermissionValidator, permissions will be checked using Minecrafts permission level system, see https://minecraft.wiki/w/Permission_level
+[15:44:43] [main/INFO]: Launching Cobblemon 1.8.4 
+[15:44:43] [main/INFO]: Booting FabricPermissionValidator, permissions will be checked using fabric-permissions-api, see https://github.com/lucko/fabric-permissions-api
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:pokemon
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:empty_pokeball
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:boat
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:chest_boat
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:poke_bobber
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:generic_bedrock
+[15:44:44] [main/ERROR]: No data fixer registered for cobblemon:npc
+[15:44:44] [main/INFO]: Starting the Best Spawner...
+[15:44:44] [main/INFO]: Loaded 7 spawning condition types.
+[15:44:44] [main/INFO]: Loaded 6 spawnable position types.
+[15:44:44] [main/INFO]: Loaded 4 spawn detail types.
+[15:44:44] [Cobblemon Showdown/INFO]: Starting showdown service...
+[15:44:45] [Cobblemon Showdown/INFO]: MegaShowdown config not found, creating default.
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/moves.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/battle-actions.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/battle.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/pokemon.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/abilities.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/side.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/conditions.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/index.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/mods/cobblemon/items.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/mods/cobblemon/conditions.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/mods/cobblemon/typechart.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/mods/cobblemon/moves.js
+[15:44:45] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/mods/cobblemon/abilities.js
+[15:44:45] [Cobblemon Showdown/INFO]: All files are ready!
+[15:44:46] [Cobblemon Showdown/INFO]: Showdown has been started!
+[15:44:46] [main/INFO]: Note: Cobblemon data registries are only loaded once per server instance as Pokémon species are not safe to reload.
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/custom_status registry
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/showdown/moves registry
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/showdown/ability registry
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/showdown/conditions registry
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/showdown/held_items registry
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/showdown/typecharts registry
+[15:44:46] [main/INFO]: Registered the mega_showdown:mega_showdown/showdown/scripts registry
+[15:44:46] [main/INFO]: Registered the cobblemon:molang registry
+[15:44:46] [main/INFO]: Registered the cobblemon:species_features registry
+[15:44:46] [main/INFO]: Registered the cobblemon:global_species_features registry
+[15:44:46] [main/INFO]: Registered the cobblemon:species_feature_assignments registry
+[15:44:46] [main/INFO]: Registered the cobblemon:action_effects registry
+[15:44:46] [main/INFO]: Registered the cobblemon:moves registry
+[15:44:46] [main/INFO]: Registered the cobblemon:moveset_builders registry
+[15:44:46] [main/INFO]: Registered the cobblemon:abilities registry
+[15:44:46] [main/INFO]: Registered the cobblemon:behaviours registry
+[15:44:46] [main/INFO]: Registered the cobblemon:marks registry
+[15:44:46] [main/INFO]: Registered the cobblemon:species registry
+[15:44:46] [main/INFO]: Registered the cobblemon:species_additions registry
+[15:44:46] [main/INFO]: Registered the cobblemon:pokeballs registry
+[15:44:46] [main/INFO]: Registered the cobblemon:properties_tab_completion registry
+[15:44:46] [main/INFO]: Registered the cobblemon:party_pools registry
+[15:44:46] [main/INFO]: Registered the cobblemon:party_compositions registry
+[15:44:46] [main/INFO]: Registered the cobblemon:spawn_detail_presets registry
+[15:44:46] [main/INFO]: Registered the cobblemon:spawn_rules registry
+[15:44:46] [main/INFO]: Registered the cobblemon:mechanics registry
+[15:44:46] [main/INFO]: Registered the cobblemon:bag_items registry
+[15:44:46] [main/INFO]: Registered the cobblemon:held_items registry
+[15:44:46] [main/INFO]: Registered the cobblemon:dialogues registry
+[15:44:46] [main/INFO]: Registered the cobblemon:natural_materials registry
+[15:44:46] [main/INFO]: Registered the cobblemon:fossils registry
+[15:44:46] [main/INFO]: Registered the cobblemon:npc_preset registry
+[15:44:46] [main/INFO]: Registered the cobblemon:npc registry
+[15:44:46] [main/INFO]: Registered the cobblemon:dex_entries registry
+[15:44:46] [main/INFO]: Registered the cobblemon:dex_entry_additions registry
+[15:44:46] [main/INFO]: Registered the cobblemon:dexes registry
+[15:44:46] [main/INFO]: Registered the cobblemon:dex_additions registry
+[15:44:46] [main/INFO]: Registered the cobblemon:cosmetic_items registry
+[15:44:46] [main/INFO]: Registered the cobblemon:callbacks registry
+[15:44:46] [main/INFO]: Registered the cobblemon:unlockable_pc_box_wallpapers registry
+[15:44:46] [main/INFO]: Registered the cobblemon:starters registry
+[15:44:46] [main/INFO]: Registered the cobblemon:spawn_pool_world registry
+[15:44:46] [main/INFO]: Registered the cobblemon:pokerods registry
+[15:44:46] [main/INFO]: Registered the cobblemon:berries registry
+[15:44:46] [main/INFO]: Registered the cobblemon:habitat_pools registry
+[15:44:46] [main/INFO]: Registered the cobblemon:seasonings registry
+[15:44:46] [main/INFO]: Registered the cobblemon:pokemon_interactions registry
+[15:44:46] [main/INFO]: Registered the cobblemon:spawn_bait_effects registry
+[15:44:46] [main/INFO]: Registered the cobblemon:ride_settings registry
+[15:44:46] [main/INFO]: Registered the cobblemon:technical_machines registry
+[15:44:46] [main/INFO]: [CobblePulse-Tools] 82 leurres prêts (emplacement Accessories « cobblepulse_lure »)
+[15:44:46] [main/INFO]: [CobblePulse-Tools] Movement Plate, Stick Plate et Baguette d'édition prêtes (vitesse des plaques : 0.6)
+[15:44:46] [main/INFO]: Registering C2S receiver with id mega_showdown:mega_evo
+[15:44:46] [main/INFO]: Registering C2S receiver with id mega_showdown:primal_evo
+[15:44:46] [main/INFO]: Registering C2S receiver with id mega_showdown:crown
+[15:44:46] [main/INFO]: Registering C2S receiver with id mega_showdown:ultra_burst
+[15:44:46] [main/INFO]: Registering C2S receiver with id mega_showdown:secret_sword_move_swap
+[15:44:47] [main/INFO]: glisco: It is only sometimes a hazard, so I would say it is a casino
+[15:44:48] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:44:49] [main/INFO]: Found new data pack file/cpt-leurrix.zip, loading it automatically
+[15:44:49] [main/INFO]: No existing world data, creating new world
+[15:44:50] [Worker-Main-1/INFO]: [CobblePulse-Utils] /pokedex existait deja : fusion (ses sous-commandes restent disponibles)
+[15:44:50] [Worker-Main-1/INFO]: [CobblePulse-Utils] /return existait deja : fusion (ses sous-commandes restent disponibles)
+[15:44:50] [Worker-Main-1/INFO]: [CobblePulse-Utils] /pokeheal existait deja : fusion (ses sous-commandes restent disponibles)
+[15:44:50] [Worker-Main-1/INFO]: [CobblePulse-Utils] /pokebox existait deja : fusion (ses sous-commandes restent disponibles)
+[15:44:50] [main/INFO]: Loaded 2447 recipes
+[15:44:50] [main/INFO]: Loaded 2456 advancements
+[15:44:51] [main/INFO]: Loaded custom elemental statuses
+[15:44:52] [main/INFO]: Loaded 11 server scripts and 1 client scripts
+[15:44:53] [main/INFO]: Loaded 936 moves
+[15:44:53] [main/INFO]: Loaded 321 abilities
+[15:44:53] [main/INFO]: Loaded 49 entity behaviours
+[15:44:53] [main/INFO]: Loaded 168 marks
+[15:44:54] [main/INFO]: Finished additions
+[15:44:54] [cobblemon Datafixer Bootstrap/INFO]: 6 Datafixer optimizations took 25 milliseconds
+[15:44:55] [main/INFO]: Loaded 1026 Pokémon species
+[15:44:55] [main/INFO]: Loaded 0 party compositions.
+[15:44:55] [main/INFO]: Loaded 22 spawn detail presets.
+[15:44:55] [main/INFO]: Starting dummy Showdown battle to force it to pre-load data.
+[15:44:55] [main/INFO]: Imported 266 held item IDs from showdown
+[15:44:55] [main/INFO]: Loaded 15 fossils
+[15:44:55] [main/INFO]: Loaded 8 callbacks and 0 client callbacks
+[15:44:57] [main/INFO]: Loaded 70 berries
+[15:44:57] [main/INFO]: Loaded 167 Pokémon interaction sets
+[15:44:59] [main/INFO]: Applied 986 biome modifications to 64 of 64 new biomes in 18.02 ms
+[15:44:59] [Server thread/INFO]: [CobblePulse-Utils] Stockage actif : SQLite (./config/cobblepulse/utils/data/cobblepulse_utils.db)
+[15:44:59] [Server thread/WARN]: [CobblePulse-Utils] Aucun mod d'economie (CobbleDollars / Impactor) : Shop, GTS et STS utilisent un porte-monnaie temporaire.
+[15:44:59] [Server thread/INFO]: [CobblePulse-Utils] Economie : Aucune (porte-monnaie temporaire)
+[15:44:59] [Server thread/INFO]:         __    
+[15:44:59] [Server thread/INFO]:   |    |__)   LuckPerms v5.4.140
+[15:44:59] [Server thread/INFO]:   |___ |      Running on Fabric - fabric@0.116.18+1.21.1
+[15:44:59] [Server thread/INFO]: 
+[15:44:59] [Server thread/INFO]: Loading configuration...
+[15:45:00] [Server thread/INFO]: Loading storage provider... [H2]
+[15:45:00] [Server thread/INFO]: Loading internal permission managers...
+[15:45:00] [Server thread/INFO]: Performing initial data load...
+[15:45:00] [Server thread/INFO]: Successfully enabled. (took 675ms)
+[15:45:00] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[15:45:00] [Server thread/INFO]: Loading properties
+[15:45:00] [Server thread/INFO]: Default game type: SURVIVAL
+[15:45:00] [Server thread/INFO]: Generating keypair
+[15:45:00] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:45:00] [Server thread/INFO]: Using epoll channel type
+[15:45:00] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:45:00] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:45:00] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:45:00] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:45:00] [Server thread/INFO]: Preparing level "world"
+[15:45:06] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:45:06] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[15:45:07] [Worker-Main-2/INFO]: Preparing spawn area: 2%
+[15:45:07] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[15:45:08] [Worker-Main-1/INFO]: Preparing spawn area: 12%
+[15:45:08] [Worker-Main-1/INFO]: Preparing spawn area: 18%
+[15:45:09] [Worker-Main-2/INFO]: Preparing spawn area: 18%
+[15:45:09] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[15:45:10] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[15:45:10] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[15:45:11] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[15:45:11] [Server thread/INFO]: Time elapsed: 4595 ms
+[15:45:11] [Server thread/INFO]: Done (10.649s)! For help, type "help"
+[15:45:11] [Server thread/INFO]: Optimizing spawn pools...
+[15:45:11] [Server thread/INFO]: [CobblePulse-Utils] Noms d'especes : 1026 (2050 venant de 1 datapack(s), 1 sans traduction des mods) en 52 ms
+[15:45:11] [Server thread/INFO]: [CobblePulse-Utils] Boss au-dela du niveau 100 : enregistrement verifie.
+[15:45:11] [Server thread/INFO]: [CobblePulse-Utils] Commandes d'autres mods remplacees : [pokedex, return, pokeheal, pokebox]
+[15:45:11] [Server thread/INFO]: [CobblePulse-Utils] Pret (4 categories de shop, 3 kits, 0 warps)
+[15:45:16] [CobblePulse-Utils-DB-sqlite/INFO]: [CobblePulse-Utils] Reservoir de l'Echange Miracle complete : +72 Pokemon
+[15:45:16] [Worker-Main-2/WARN]: Unable to read property: facing with value: up for blockstate: {Name:"mega_showdown:wishing_star_crystal",Properties:{facing:"up",waterlogged:"false"}}
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS blocs_et_objets
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS recette_movement_plate - cobblepulse_tools:movement_plate
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS recette_stick_plate - cobblepulse_tools:stick_plate
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS baguette_sans_recette
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS recette_ascenseur - cobblepulse_tools:elevator
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS loot_movement_plate - [1 cobblepulse_tools:movement_plate]
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS pioche_movement_plate
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS loot_stick_plate - [1 cobblepulse_tools:stick_plate]
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS pioche_stick_plate
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS loot_elevator - [1 cobblepulse_tools:elevator]
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS pioche_elevator
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS advancement_movement_plate
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS advancement_stick_plate
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS advancement_elevator
+[15:45:20] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4162ms or 83 ticks behind
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS stick_plate_ralentit - 0.4
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS ascenseur_monte_au_suivant - class_2338{x=2036, y=207, z=2014}
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS ascenseur_saute_l_obstrue - class_2338{x=2036, y=214, z=2014}
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS ascenseur_portee_max - null class_2338{x=2036, y=232, z=2014} null
+[15:45:20] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS ascenseur_descend - class_2338{x=2036, y=207, z=2014} null
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS boucle_detectee_a_la_pose
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS boucle_face_a_face
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS baguette_retrouve_le_sauvage
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS fiche_pokemon - {"uuid":"859c392e-67ed-483f-b3c4-a2d80c749792","species":"cobblemon:pikachu","form":"","level":10,"max_level":100,"shiny":false,"gender":"female","nature":"cobblemon:naive","minted":"","ability":"static","ivs":{"hp":26,"atk":25,"def":1,"spa":12,"spd":15,"spe":12},"evs":{"hp":0,"atk":0,"def":0,"spa":0,"spd":0,"spe":0},"moves":["thundershock","doubleteam","thunderwave","tailwhip"],"held":"","ball":"cobblemon:poke_ball","nickname":"","tera":"cobblemon:electric","friendship":50,"dmax":0,"gmax":false,"tradeable":true,"hp":29,"max_hp":29,"ot":""}
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS edition_complete - Raichu nv50 shiny modest lightningrod [thunderbolt, voltswitch, focusblast, nastyplot] iv=true ev=252/4 held=1 cobblemon:leftovers ball=cobblemon:ultra_ball nick=literal{Testeur} tera=cobblemon:fairy friend=200 dmax=5 gmax=false changed=[espèce → Raichu, niveau → 50, chromatique, nature → modest, talent → lightningrod, IV hp=31 atk=31 def=31 spa=31 spd=31 spe=31, EV hp=4 spa=252 spe=252, capacités 1:thunderbolt 2:voltswitch 3:focusblast 4:nastyplot, objet tenu → cobblemon:leftovers, Ball → ultra_ball, surnom → Testeur, Téra → fairy, bonheur → 200, Dynamax → 5] erreurs=[]
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS gigamax - true [] / false [Facteur Gigamax impossible pour Raichu]
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS valeurs_refusees - [Espèce inconnue : cobblemon:pasunpokemon, Niveau 5000 hors limites (1 à 100), Genre genderless impossible pour Raichu, Total d'EV 1200 > 510 : EV inchangés, Capacité en double : thunderbolt (capacités inchangées), Bonheur 999 hors limites (0 à 255)]
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS forme_genre_menthe_talent - alola [female, alolan] FEMALE levitate []
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS showdown_lecture - {"species":"cobblemon:raichu","form":"alola","nickname":"Sparky","gender":"female","held":"cobblemon:leftovers","ability":"surgesurfer","tera":"cobblemon:electric","nature":"cobblemon:timid","level":60,"shiny":true,"evs":{"hp":0,"atk":0,"def":0,"spa":252,"spd":4,"spe":252},"ivs":{"hp":31,"atk":0,"def":31,"spa":31,"spd":31,"spe":31},"moves":["thunderbolt","psychic","focusblast","nastyplot"]} []
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS showdown_creation - Raichu nv60 shiny timid surgesurfer [thunderbolt, psychic, focusblast, nastyplot] []
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS showdown_export_relu_identique - Sparky (Raichu-Alola) (F) @ Leftovers|Ability: Surge Surfer|Level: 60|Shiny: Yes|Happiness: 50|Dynamax Level: 0|Tera Type: Electric|EVs: 252 SpA / 4 SpD / 252 Spe|Timid Nature|IVs: 0 Atk|- Thunderbolt|- Psychic|- Focus Blast|- Nasty Plot -> {"species":"cobblemon:raichu","form":"alola","nickname":"Sparky","gender":"female","held":"cobblemon:leftovers","ability":"surgesurfer","friendship":50,"dmax":0,"tera":"cobblemon:electric","nature":"cobblemon:timid","level":60,"shiny":true,"evs":{"hp":0,"atk":0,"def":0,"spa":252,"spd":4,"spe":252},"ivs":{"hp":31,"atk":0,"def":31,"spa":31,"spd":31,"spe":31},"moves":["thunderbolt","psychic","focusblast","nastyplot"]} []
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS showdown_equipe - 2 {"species":"cobblemon:garchomp","form":"","nickname":"","held":"cobblemon:choice_scarf","ability":"roughskin","nature":"cobblemon:jolly","level":100,"shiny":false,"evs":{"hp":0,"atk":252,"def":0,"spa":0,"spd":4,"spe":252},"ivs":{"hp":31,"atk":31,"def":31,"spa":31,"spd":31,"spe":31},"moves":["earthquake","outrage"]} []
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS showdown_espece_inconnue - [Espèce inconnue : « Pasunpokemon »]
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS retour_forme_de_base - [female] []
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurres_enregistres - 82 / 41
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurres_recettes_toutes_chargees - 84 
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS recette_type_tera_shard_or - true
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS recette_pendentif_2_ficelles_4_lingots - 2 ficelles, 4 lingots
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurres_dans_le_tag_d_emplacement
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS lures_json_defaut - 82 entrées
+[15:45:21] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurres_non_enchantables
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS emplacement_leurre_accessories - taille 1
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_porte_decompte - used=20 actifs=1
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_effet_de_statut - 1 11980
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_porte_desenchante
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_epuise_pendentif_vide - emplacement=0 minecraft:air pendentifs 0 -> 1
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_desactive_sans_effet
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS entite_mise_a_jour - cobblemon:raichu [shiny, female]
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_type_poids_apparition - talonflame-1
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_groupe_oeuf_poids - dipplin-1
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_ev_poids - chingling-1
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_pokemon_de_datapack - cobblemon:leurrix 19.53125
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_shiny_taux - 2275.5557 / 4096.0
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_talent_cache - anticipation -> anticipation
+[15:45:22] [Server thread/INFO]: [CobblePulse-Utils] CobblePulse Tools détecté : leurres Boss et /repair des leurres pris en charge.
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_boss - 1.75 Utils : 1.0 % -> 1.75 %
+[15:45:22] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS leurre_repair - 1 0 -1 Utils=1
+[15:45:23] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS mob_pousse_vers_le_nord - x=2022.59 z=2012.42 v=0.074
+[15:45:24] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS chaine_puis_stick_plate - x=2005.09 z=2000.50 v=0.000
+[15:45:24] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS elan_apres_la_chaine - x=2004.65 z=2004.50 v=0.000
+[15:45:24] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS ouest_et_recentrage - x=2008.15 z=2008.51 v=0.000
+[15:45:27] [Server thread/INFO]: [CobblePulse-Tools][selftest] PASS boucle_arretee_en_jeu - x=2030.87 z=2000.90 v=0.000
+[15:45:27] [Server thread/INFO]: [CobblePulse-Tools][selftest] SELFTEST SUMMARY: 60 pass, 0 fail
+[15:45:27] [Server thread/INFO]: [CobblePulse-Tools][selftest] SELFTEST DONE
+[15:45:27] [Server thread/INFO]: [Tools] tools.json rechargé.
+[15:45:34] [Server thread/INFO]: Stopping the server
+[15:45:34] [Server thread/INFO]: Starting shutdown process...
+[15:45:34] [Server thread/INFO]: Closing storage...
+[15:45:35] [Server thread/INFO]: Goodbye!
+[15:45:35] [Server thread/INFO]: Stopping server
+[15:45:35] [Server thread/INFO]: Saving players
+[15:45:35] [Server thread/INFO]: Saving worlds
+[15:45:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:45:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:45:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:45:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:45:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:45:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:45:35] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,4 @@
+total 1112
+drwxr-xr-x  2 runner runner    4096 Dec  1 15:44 .
+drwxr-xr-x 12 runner runner    4096 Dec  1 15:44 ..
+-rw-r--r--  1 runner runner 1128372 Dec  1 15:44 accessories-5edab210a283.jar
