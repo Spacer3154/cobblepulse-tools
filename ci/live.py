@@ -83,7 +83,7 @@ def wait_for(token, timeout):
 ok = wait_for("Done (", 900)
 log("serveur pret : %s" % ok)
 if ok:
-    for c in ["gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule doMobSpawning false", "time set 6000", "weather clear"]:
+    for c in ["gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule doMobSpawning false", "gamerule doPokemonSpawning false", "time set 6000", "weather clear"]:
         srv.stdin.write(c + "\n")
         srv.stdin.flush()
         time.sleep(1)

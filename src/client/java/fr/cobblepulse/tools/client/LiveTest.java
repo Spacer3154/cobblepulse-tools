@@ -114,6 +114,7 @@ final class LiveTest {
             cmd(mc, "setblock " + (X + 20) + " " + (Y + 1) + " " + (Z + 1) + " cobblepulse_tools:movement_plate[facing=north]");
         });
         STEPS.add(mc -> cmd(mc, "tp @s " + X + ".5 " + (Y + 1.07) + " " + Z + ".5 -90 25"));
+        STEPS.add(mc -> CobblePulseTools.LOG.info(TAG + "plaques : {}", where(mc)));
         STEPS.add(mc -> {
             check("joueur_pousse_puis_arrete", Math.floor(mc.player.getX()) == X + 5 && Math.abs(mc.player.getDeltaMovement().x) < 0.05, where(mc));
             shot(mc, "live_01_plaques");
@@ -201,9 +202,10 @@ final class LiveTest {
         STEPS.add(mc -> cmd(mc, "pokespawn pikachu level=5"));
         STEPS.add(mc -> {
             select(mc, ModContent.EDITOR_WAND);
+            // le sauvage le plus proche (d'autres peuvent etre apparus autour, hors de portee)
             PokemonEntity wild = null;
             for (PokemonEntity pe : mc.level.getEntitiesOfClass(PokemonEntity.class, mc.player.getBoundingBox().inflate(10))) {
-                if (pe.getOwnerUUID() == null) wild = pe;
+                if (pe.getOwnerUUID() == null && (wild == null || pe.distanceToSqr(mc.player) < wild.distanceToSqr(mc.player))) wild = pe;
             }
             check("pokemon_sauvage_present", wild != null, mc.level.getEntitiesOfClass(PokemonEntity.class, mc.player.getBoundingBox().inflate(32)).stream()
                     .map(pe -> pe.getPokemon().getSpecies().getName() + "@" + (int) pe.getX() + "," + (int) pe.getY() + "," + (int) pe.getZ() + " owner=" + pe.getOwnerUUID()).toList().toString());
