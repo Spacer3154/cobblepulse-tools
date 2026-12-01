@@ -85,7 +85,11 @@ public final class LureTicker {
                 int used = Math.min(total, before + elapsed);
                 int remaining = total - used;
                 if (remaining <= 0) {
-                    w.set(new ItemStack(LureContent.emptyPendant(li.def)));
+                    // l'emplacement se vide ; le pendentif vide va dans l'inventaire (au sol s'il est plein)
+                    w.set(ItemStack.EMPTY);
+                    ItemStack empty = new ItemStack(LureContent.emptyPendant(li.def));
+                    if (!p.getInventory().add(empty)) p.drop(empty, false);
+                    p.inventoryMenu.broadcastChanges();
                     p.sendSystemMessage(Component.translatable("lure.cobblepulse_tools.expired", st.getHoverName(),
                             LureContent.emptyPendant(li.def).getDescription()).withStyle(ChatFormatting.GOLD));
                     p.level().playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.ITEM_BREAK, SoundSource.PLAYERS, 0.7f, 1.2f);

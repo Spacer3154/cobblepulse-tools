@@ -191,7 +191,7 @@
   "lure.cobblepulse_tools.repair_yes": "Repairable with /repair",
   "lure.cobblepulse_tools.repair_no": "Not repairable",
   "lure.cobblepulse_tools.disabled": "Disabled on this server",
-  "lure.cobblepulse_tools.expired": "%s ran out: it turns back into an %s.",
+  "lure.cobblepulse_tools.expired": "%s ran out: an %s was added to your inventory.",
   "lure.cobblepulse_tools.warn": "%s: only %s left",
   "accessories.slot.cobblepulse_lure": "Lure",
   "itemGroup.cobblepulse_tools.lures": "CobblePulse: Lures"

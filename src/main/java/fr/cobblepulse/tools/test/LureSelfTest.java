@@ -126,10 +126,13 @@ final class LureSelfTest {
         ItemStack w = new ItemStack(water);
         w.set(LureContent.LURE_USED, water.totalTicks() - 10);
         LureSlots.equip(fake, w);
+        int before = fake.getInventory().countItem(LureContent.EMPTY_SILVER_PENDANT);
         LureTicker.tickPlayer(fake, 20);
         ItemStack after = LureSlots.container(fake).getAccessories().getItem(0);
-        check("leurre_epuise_pendentif_vide", after.is(LureContent.EMPTY_SILVER_PENDANT) && LureTicker.active(fake.getUUID()).isEmpty()
-                && fake.getEffect(eff) == null && fake.getEffect(LureContent.EFFECTS.get("lure_type_water")) == null, after.toString());
+        int pendants = fake.getInventory().countItem(LureContent.EMPTY_SILVER_PENDANT);
+        check("leurre_epuise_pendentif_vide", after.isEmpty() && pendants == before + 1 && LureTicker.active(fake.getUUID()).isEmpty()
+                && fake.getEffect(eff) == null && fake.getEffect(LureContent.EFFECTS.get("lure_type_water")) == null,
+                "emplacement=" + after + " pendentifs " + before + " -> " + pendants);
         // leurre desactive : ni effet ni usure
         LuresConfig.Entry e = LuresConfig.get().entry(LureDefs.BY_KEY.get("shiny_strong"));
         e.enabled = false;

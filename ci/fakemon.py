@@ -38,5 +38,13 @@ def make(srv):
         z.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": 48, "description": "CobblePulse Tools CI Leurrix"}}))
         z.writestr("data/cobblemon/species/custom/leurrix.json", json.dumps(sp, indent=2))
         z.writestr("data/cobblemon/spawn_pool_world/leurrix.json", json.dumps(spawn, indent=2))
+        # vitrine du test client : une seule commande (/function) au lieu de 26 /give (expulsion pour spam)
+        show = ["type_fire_weak", "type_fire_strong", "type_water_strong", "type_grass_strong", "type_electric_strong", "type_psychic_strong",
+                "type_dragon_strong", "type_fairy_strong", "type_ghost_weak", "egg_group_monster_weak", "egg_group_monster_strong",
+                "egg_group_water_1_strong", "egg_group_dragon_strong", "egg_group_ditto_strong", "ev_hp_weak", "ev_hp_strong", "ev_atk_strong",
+                "ev_spe_strong", "hidden_ability_weak", "hidden_ability_strong", "shiny_weak", "shiny_strong", "boss_weak", "boss_strong"]
+        fn = [f"give @s cobblepulse_tools:lure_{k}" for k in show]
+        fn += ["give @s cobblepulse_tools:empty_silver_pendant 4", "give @s cobblepulse_tools:empty_gold_pendant 4"]
+        z.writestr("data/cpt/function/vitrine.mcfunction", "\n".join(fn) + "\n")
     open(dst, "wb").write(buf.getvalue())
     return "cree (%s, EV %s)" % (names[0], key)

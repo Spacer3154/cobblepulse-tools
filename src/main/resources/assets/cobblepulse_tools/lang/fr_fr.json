@@ -191,7 +191,7 @@
   "lure.cobblepulse_tools.repair_yes": "Réparable avec /repair",
   "lure.cobblepulse_tools.repair_no": "Non réparable",
   "lure.cobblepulse_tools.disabled": "Désactivé sur ce serveur",
-  "lure.cobblepulse_tools.expired": "%s est épuisé : il redevient un %s.",
+  "lure.cobblepulse_tools.expired": "%s est épuisé : un %s rejoint ton inventaire.",
   "lure.cobblepulse_tools.warn": "%s : plus que %s",
   "accessories.slot.cobblepulse_lure": "Leurre",
   "itemGroup.cobblepulse_tools.lures": "CobblePulse : Leurres"

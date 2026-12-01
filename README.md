@@ -25,7 +25,7 @@ Outils de CobblePulse inspirés de Pixelmon, pour Minecraft 1.21.1 (Fabric) et C
 - Recette : 8 lingots de fer autour d'une redstone. Pioche nécessaire.
 
 ### Leurres (82 leurres + 2 pendentifs vides)
-Inspirés de Pixelmon, adaptés à Cobblemon et Accessories. Un leurre agit **uniquement porté dans l'emplacement « Leurre »** d'Accessories (emplacement dédié, sans conflit avec Mega Showdown) et **s'use au temps passé porté** : 5 min (faible) ou 10 min (fort) par défaut. Épuisé, il redevient un **Pendentif en argent vide** (faible) ou **en or vide** (fort).
+Inspirés de Pixelmon, adaptés à Cobblemon et Accessories. Un leurre agit **uniquement porté dans l'emplacement « Leurre »** d'Accessories (emplacement dédié, sans conflit avec Mega Showdown) et **s'use au temps passé porté** : 5 min (faible) ou 10 min (fort) par défaut. Épuisé, il quitte l'emplacement et un **Pendentif en argent vide** (faible) ou **en or vide** (fort) arrive dans l'inventaire (au sol si l'inventaire est plein).
 
 | Catégorie | Effet (défaut faible / fort) |
 |---|---|
