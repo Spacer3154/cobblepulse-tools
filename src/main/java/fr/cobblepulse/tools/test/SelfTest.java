@@ -219,6 +219,10 @@ public final class SelfTest {
             check("ascenseur_portee_max", u3 == null && base.above(30).equals(u4) && u5 == null, u3 + " " + u4 + " " + u5);
             check("ascenseur_descend", base.above(5).equals(d1) && d2 == null, d1 + " " + d2);
         });
+        // I : leurres (contenu, porteur simule, effets sur les apparitions / shiny / talent cache / Boss / repair)
+        at(25, () -> LureSelfTest.content(server));
+        at(30, () -> LureSelfTest.wearing(server));
+        at(35, () -> LureSelfTest.effects(server));
         // G : baguette (editeur) sur un vrai Pokemon sauvage
         at(20, () -> wandTests(server, lvl));
         at(150, () -> {

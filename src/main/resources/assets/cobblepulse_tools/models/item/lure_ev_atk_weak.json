@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobblepulse_tools:item/lure_ev_atk_weak"
+  }
+}

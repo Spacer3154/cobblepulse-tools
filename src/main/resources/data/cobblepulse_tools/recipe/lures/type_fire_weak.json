@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mega_showdown"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_silver_pendant"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "cobblemon:oran_berry"
+    },
+    {
+      "item": "mega_showdown:fire_tera_shard"
+    },
+    {
+      "item": "cobblemon:occa_berry"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_type_fire_weak",
+    "count": 1
+  }
+}

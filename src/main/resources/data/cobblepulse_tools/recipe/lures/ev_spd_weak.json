@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_silver_pendant"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "cobblemon:oran_berry"
+    },
+    {
+      "item": "cobblemon:grepa_berry"
+    },
+    {
+      "item": "cobblemon:grepa_berry"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_ev_spd_weak",
+    "count": 1
+  }
+}

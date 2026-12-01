@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "amount": 1,
+  "operation": "set",
+  "order": 1050,
+  "icon": "cobblepulse_tools:gui/slot/lure",
+  "validators": [
+    "accessories:tag"
+  ]
+}

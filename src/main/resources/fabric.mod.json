@@ -19,9 +19,11 @@
     "java": ">=21",
     "fabric-api": "*",
     "fabric-language-kotlin": "*",
-    "cobblemon": ">=1.8.0"
+    "cobblemon": ">=1.8.0",
+    "accessories": ">=1.1.0-beta.52"
   },
   "recommends": {
-    "luckperms": "*"
+    "luckperms": "*",
+    "mega_showdown": "*"
   }
 }

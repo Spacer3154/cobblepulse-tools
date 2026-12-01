@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobblepulse_tools:item/lure_egg_group_human_like_weak"
+  }
+}

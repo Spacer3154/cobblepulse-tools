@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_silver_pendant"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "cobblemon:oran_berry"
+    },
+    {
+      "item": "cobblemon:liechi_berry"
+    },
+    {
+      "item": "cobblemon:ganlon_berry"
+    },
+    {
+      "item": "cobblemon:dusk_ball"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_boss_weak",
+    "count": 1
+  }
+}

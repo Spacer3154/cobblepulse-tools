@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CI : vrai serveur Fabric 1.21.1 (Cobblemon 1.8.4 + LuckPerms + CobblePulse Tools), auto-tests du mod
 (/cptools selftest) puis redemarrage pour verifier que le monde avec les plaques se recharge."""
-import glob, json, os, queue, shutil, subprocess, sys, threading, time, urllib.request
+import glob, json, os, queue, re, shutil, subprocess, sys, threading, time, urllib.request
 
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "out")
 DISC = os.path.join(OUT, "discover")
@@ -34,12 +34,27 @@ for j in [j for j in glob.glob("build/libs/*.jar") if not j.endswith("-sources.j
     shutil.copy(j, os.path.join(SRV, "mods"))
     log("mod tools " + j)
 
+# CobblePulse Utils (derniere version de sa branche ci-output) : pont leurre Boss et /repair
+try:
+    files = json.loads(get("https://api.github.com/repos/Spacer3154/cobblepulse-utils/contents?ref=ci-output"))
+    uj = next((f for f in files if re.match(r"cobblepulse-utils-.*\.jar$", f["name"]) and "sources" not in f["name"]), None)
+    if uj:
+        open(os.path.join(SRV, "mods", uj["name"]), "wb").write(get(uj["download_url"]))
+        log("mod utils " + uj["name"])
+except Exception as e:
+    log("!! utils : %s" % e)
+
 installer = json.loads(get("https://meta.fabricmc.net/v2/versions/installer"))[0]["version"]
 loader = props.get("loader_version")
 open(os.path.join(SRV, "server.jar"), "wb").write(get(f"https://meta.fabricmc.net/v2/versions/loader/1.21.1/{loader}/{installer}/server/jar"))
 open(os.path.join(SRV, "eula.txt"), "w").write("eula=true\n")
 open(os.path.join(SRV, "server.properties"), "w").write(
     "online-mode=false\nview-distance=4\nsimulation-distance=4\nspawn-protection=0\nmax-tick-time=-1\nlevel-seed=cobblepulse\nsync-chunk-writes=false\n")
+
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fakemon
+log("datapack Leurrix : " + fakemon.make(SRV))
 
 
 def run_server(label, commands):

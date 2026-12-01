@@ -1,6 +1,6 @@
 # CobblePulse Tools
 
-Outils de CobblePulse inspirés de Pixelmon, pour Minecraft 1.21.1 (Fabric) et Cobblemon 1.8.4. Le même jar va sur le serveur et dans le modpack (les blocs sont enregistrés des deux côtés).
+Outils de CobblePulse inspirés de Pixelmon, pour Minecraft 1.21.1 (Fabric) et Cobblemon 1.8.4. Nécessite Accessories (déjà requis par Mega Showdown). Le même jar va sur le serveur et dans le modpack (les blocs sont enregistrés des deux côtés).
 
 ## Contenu
 
@@ -24,6 +24,38 @@ Outils de CobblePulse inspirés de Pixelmon, pour Minecraft 1.21.1 (Fabric) et C
 - Marche aussi avec un tapis posé dessus. Pas en vol créatif, ni à dos de monture.
 - Recette : 8 lingots de fer autour d'une redstone. Pioche nécessaire.
 
+### Leurres (82 leurres + 2 pendentifs vides)
+Inspirés de Pixelmon, adaptés à Cobblemon et Accessories. Un leurre agit **uniquement porté dans l'emplacement « Leurre »** d'Accessories (emplacement dédié, sans conflit avec Mega Showdown) et **s'use au temps passé porté** : 5 min (faible) ou 10 min (fort) par défaut. Épuisé, il redevient un **Pendentif en argent vide** (faible) ou **en or vide** (fort).
+
+| Catégorie | Effet (défaut faible / fort) |
+|---|---|
+| Type (18) | ×1,25 / ×2,5 apparitions des Pokémon du type |
+| Groupe d'œuf (14, hors Inconnu) | ×1,25 / ×2,5 apparitions du groupe |
+| EV (6 stats) | ×1,25 / ×2,5 apparitions des Pokémon qui donnent ces EV |
+| Talent caché | 1,3 % / 1,8 % de chances qu'un Pokémon apparu ait son talent caché (Cobblemon n'en donne jamais à l'état sauvage) |
+| Shiny | chances de shiny ×1,3 / ×1,8 |
+| Boss | chance de promotion en Boss ×1,25 / ×1,75 (CobblePulse Utils 1.6.2+) |
+
+- Les espèces de **datapacks et d'autres mods** sont traitées comme celles de Cobblemon (types, groupes d'œuf, EV et talents lus dans leur fichier d'espèce, forme comprise).
+- Le leurre porté s'affiche comme un **effet de statut** (« Leurre : Pokémon Feu », niveau II pour un fort) avec son temps restant ; purement visuel.
+- Info-bulle : effet, temps restant, réparable ou non. Barre sous l'icône = temps restant. Avertissement à 30 s, message à l'épuisement.
+- **Non enchantables** (table refusée, enchantement retiré s'il arrive autrement). Pas de durabilité vanilla : ni enclume, ni meule, ni Raccommodage.
+- `/repair` (CobblePulse Utils) : répare un leurre seulement si `allow_repair` l'autorise (faibles oui, forts non par défaut).
+- Recettes (JSON modifiables, `data/cobblepulse_tools/recipe/lures/`) :
+  - pendentif vide : 2 ficelles + 4 lingots (fer : argent, or : or) ;
+  - leurre faible : pendentif en argent + lingot de fer + baie Oran + ingrédients ; fort : pendentif en or + lingot d'or + baie Sitrus + ingrédients ;
+  - type : Tera Shard du type (Mega Showdown) + baie de résistance du type (+ Prine pour le fort) ; recettes chargées seulement si Mega Showdown est installé ;
+  - groupe d'œuf : œuf + objet du groupe (os, éclat de prismarine, morue, nautile, œil d'araignée, plume, cuir, pétales roses, pousse, émeraude, éclat d'améthyste, boule de slime, Poudre Métal, Écaille Draco ; ×2 pour le fort) ;
+  - EV : 2 baies EV de la stat (Grena, Alga, Qualot, Lonme, Resin, Tamato) + objet Pouvoir pour le fort ;
+  - talent caché : baies Sailak, Pitaye, Abriko + Poké Ball (faible) / Ultra Ball (fort) ;
+  - shiny : baies Frista et Lansat + Super Ball (faible) ; fort : + baie Enigma et Ultra Ball ;
+  - Boss : baies Lichii et Lingan + Sombre Ball ; fort : + baie Micle.
+- Staff : `/cptools leurre equiper <joueur> <leurre> [secondes restantes]`, `/cptools leurre infos <joueur>`.
+
+Configuration `config/cobblepulse/lures.json` (format de la spécification) :
+- `settings` : `require_accessory_slot` (true), `tick_interval` (20 ticks), `durations_seconds` (`weak` 300, `strong` 600), `empty_pendants`, `warn_seconds` (30).
+- `lures.<clé>` (ex. `type_fire_weak`, `egg_group_dragon_strong`, `ev_spa_weak`, `hidden_ability_strong`, `shiny_weak`, `boss_strong`) : `enabled`, `duration_seconds` (facultatif, remplace la durée de la puissance), `allow_repair`, `multiplier` ou `bonus_chance` (talent caché). Rechargée par `/cptools reload` et envoyée aux joueurs.
+
 ### Éditeur de Pokémon (baguette, staff)
 - Clic droit sur un Pokémon (sauvage ou sorti par un joueur) : ouvre l'éditeur.
 - Pokémon de l'équipe ou du PC d'un joueur en ligne : `/cptools editer <joueur> <1-6>` ou `/cptools editer <joueur> pc <boîte> <emplacement>`.
@@ -39,7 +71,9 @@ Outils de CobblePulse inspirés de Pixelmon, pour Minecraft 1.21.1 (Fabric) et C
 | `/cptools baguette [joueur]` | Donne l'Éditeur de Pokémon |
 | `/cptools editer <joueur> <1-6>` | Édite un Pokémon de l'équipe |
 | `/cptools editer <joueur> pc <boîte> <emplacement>` | Édite un Pokémon du PC |
-| `/cptools reload` | Recharge `config/cobblepulse/tools.json` |
+| `/cptools leurre equiper <joueur> <leurre> [secondes]` | Place un leurre dans l'emplacement Leurre (l'ancien objet revient dans l'inventaire) |
+| `/cptools leurre infos <joueur>` | Leurres actifs et temps restant |
+| `/cptools reload` | Recharge `tools.json` et `lures.json` |
 
 ## Configuration (`config/cobblepulse/tools.json`)
 - `movement_plate_speed` (0.6) : vitesse donnée par une plaque (≈ 6,5 blocs/s). Envoyée aux clients à la connexion et au `reload`.

@@ -23,6 +23,7 @@ public final class CobblePulseTools implements ModInitializer {
     public void onInitialize() {
         ToolsConfig.load();
         ModContent.register();
+        fr.cobblepulse.tools.lure.Lures.init();
         ToolsNet.registerTypes();
         ToolsNet.registerServer();
         WandService.register();

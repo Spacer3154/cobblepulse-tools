@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_gold_pendant"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "item": "cobblemon:sitrus_berry"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:bone"
+    },
+    {
+      "item": "minecraft:bone"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_egg_group_monster_strong",
+    "count": 1
+  }
+}

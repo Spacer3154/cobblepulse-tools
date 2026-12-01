@@ -295,6 +295,55 @@ final class LiveTest {
             pulse(mc.options.keyShift);
         });
         STEPS.add(mc -> check("ascenseur_accroupi_descend", Math.abs(mc.player.getY() - (Y + 1)) < 0.1, where(mc)));
+        // leurres : emplacement Accessories, effet de statut, duree, epuisement
+        STEPS.add(mc -> cmd(mc, "cptools leurre equiper " + mc.player.getGameProfile().getName() + " type_fire_strong"));
+        STEPS.add(mc -> {
+            var eff = fr.cobblepulse.tools.lure.LureContent.EFFECTS.get("lure_type_fire");
+            var inst = mc.player.getEffect(eff);
+            var c = fr.cobblepulse.tools.lure.LureSlots.container(mc.player);
+            net.minecraft.world.item.ItemStack worn = c == null ? net.minecraft.world.item.ItemStack.EMPTY : c.getAccessories().getItem(0);
+            check("leurre_equipe_visible_client", worn.is(fr.cobblepulse.tools.lure.LureContent.ITEMS.get("type_fire_strong")), worn.toString());
+            check("leurre_effet_statut_client", inst != null && inst.getAmplifier() == 1 && inst.getDuration() > 11000,
+                    inst == null ? "absent" : inst.getAmplifier() + " " + inst.getDuration());
+            shot(mc, "live_15_leurre_effet_hud");
+            cmd(mc, "gamemode survival");
+            String[] show = {"type_fire_weak", "type_fire_strong", "type_water_strong", "type_grass_strong", "type_electric_strong", "type_psychic_strong",
+                    "type_dragon_strong", "type_fairy_strong", "type_ghost_weak", "egg_group_monster_weak", "egg_group_monster_strong",
+                    "egg_group_water_1_strong", "egg_group_dragon_strong", "egg_group_ditto_strong", "ev_hp_weak", "ev_hp_strong", "ev_atk_strong",
+                    "ev_spe_strong", "hidden_ability_weak", "hidden_ability_strong", "shiny_weak", "shiny_strong", "boss_weak", "boss_strong"};
+            for (String k : show) cmd(mc, "give @s cobblepulse_tools:lure_" + k);
+            cmd(mc, "give @s cobblepulse_tools:empty_silver_pendant 4");
+            cmd(mc, "give @s cobblepulse_tools:empty_gold_pendant 4");
+        });
+        STEPS.add(mc -> {
+            mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player));
+            var c = fr.cobblepulse.tools.lure.LureSlots.container(mc.player);
+            net.minecraft.world.item.ItemStack worn = c == null ? net.minecraft.world.item.ItemStack.EMPTY : c.getAccessories().getItem(0);
+            check("leurre_s_use_en_etant_porte", fr.cobblepulse.tools.lure.LureItem.used(worn) >= 40, "used=" + fr.cobblepulse.tools.lure.LureItem.used(worn));
+        });
+        STEPS.add(mc -> {
+            shot(mc, "live_16_inventaire_leurres");
+            mc.setScreen(null);
+            cmd(mc, "cptools leurre equiper " + mc.player.getGameProfile().getName() + " shiny_weak 5");
+        });
+        STEPS.add(mc -> {
+            var c = fr.cobblepulse.tools.lure.LureSlots.container(mc.player);
+            net.minecraft.world.item.ItemStack worn = c == null ? net.minecraft.world.item.ItemStack.EMPTY : c.getAccessories().getItem(0);
+            check("leurre_shiny_porte", worn.is(fr.cobblepulse.tools.lure.LureContent.ITEMS.get("shiny_weak"))
+                    && mc.player.getEffect(fr.cobblepulse.tools.lure.LureContent.EFFECTS.get("lure_shiny")) != null
+                    && mc.player.getEffect(fr.cobblepulse.tools.lure.LureContent.EFFECTS.get("lure_type_fire")) == null, worn.toString());
+            check("leurre_fort_rendu_a_l_inventaire", mc.player.getInventory().contains(st -> st.is(fr.cobblepulse.tools.lure.LureContent.ITEMS.get("type_fire_strong"))
+                    && fr.cobblepulse.tools.lure.LureItem.used(st) > 0), "");
+        });
+        STEPS.add(mc -> {
+        });
+        STEPS.add(mc -> {
+            var c = fr.cobblepulse.tools.lure.LureSlots.container(mc.player);
+            net.minecraft.world.item.ItemStack worn = c == null ? net.minecraft.world.item.ItemStack.EMPTY : c.getAccessories().getItem(0);
+            check("leurre_epuise_redevient_pendentif", worn.is(fr.cobblepulse.tools.lure.LureContent.EMPTY_SILVER_PENDANT)
+                    && mc.player.getEffect(fr.cobblepulse.tools.lure.LureContent.EFFECTS.get("lure_shiny")) == null, worn.toString());
+            cmd(mc, "gamemode creative");
+        });
         STEPS.add(mc -> shot(mc, "live_09_monde"));
         // sans la permission, la baguette est detruite (dernier test : le joueur n'est plus operateur)
         STEPS.add(mc -> {

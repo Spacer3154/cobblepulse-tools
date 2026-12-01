@@ -43,8 +43,17 @@ public final class ToolsCommands {
                                         .then(Commands.argument("boite", IntegerArgumentType.integer(1))
                                                 .then(Commands.argument("emplacement", IntegerArgumentType.integer(1, 30))
                                                         .executes(ToolsCommands::editPc))))))
+                .then(Commands.literal("leurre")
+                        .then(Commands.literal("equiper").then(Commands.argument("joueur", EntityArgument.player())
+                                .then(Commands.argument("leurre", com.mojang.brigadier.arguments.StringArgumentType.word())
+                                        .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(fr.cobblepulse.tools.lure.LureDefs.BY_KEY.keySet(), b))
+                                        .executes(c -> equipLure(c, -1))
+                                        .then(Commands.argument("secondes", IntegerArgumentType.integer(1))
+                                                .executes(c -> equipLure(c, IntegerArgumentType.getInteger(c, "secondes")))))))
+                        .then(Commands.literal("infos").then(Commands.argument("joueur", EntityArgument.player()).executes(ToolsCommands::lureInfo))))
                 .then(Commands.literal("reload").executes(c -> {
                     ToolsConfig.load();
+                    fr.cobblepulse.tools.lure.LuresConfig.load();
                     for (ServerPlayer p : c.getSource().getServer().getPlayerList().getPlayers()) ToolsNet.sendConfig(p);
                     c.getSource().sendSuccess(() -> Component.literal("[Tools] tools.json rechargé.").withStyle(ChatFormatting.GREEN), true);
                     return 1;
@@ -57,6 +66,44 @@ public final class ToolsCommands {
         }
         LiteralCommandNode<CommandSourceStack> node = d.register(root);
         d.register(Commands.literal("cobblepulsetools").requires(Perms::isAdmin).redirect(node));
+    }
+
+    /** Place un leurre dans l'emplacement Leurre d'un joueur (l'objet qui s'y trouvait revient dans son inventaire). */
+    private static int equipLure(CommandContext<CommandSourceStack> c, int seconds) throws CommandSyntaxException {
+        ServerPlayer target = EntityArgument.getPlayer(c, "joueur");
+        String key = com.mojang.brigadier.arguments.StringArgumentType.getString(c, "leurre");
+        var item = fr.cobblepulse.tools.lure.LureContent.ITEMS.get(key);
+        if (item == null) {
+            c.getSource().sendFailure(Component.literal("[Tools] Leurre inconnu : " + key));
+            return 0;
+        }
+        ItemStack st = new ItemStack(item);
+        if (seconds > 0) st.set(fr.cobblepulse.tools.lure.LureContent.LURE_USED, Math.max(0, item.totalTicks() - seconds * 20));
+        var cont = fr.cobblepulse.tools.lure.LureSlots.container(target);
+        ItemStack previous = cont == null || cont.getAccessories().getContainerSize() == 0 ? ItemStack.EMPTY : cont.getAccessories().getItem(0).copy();
+        if (!fr.cobblepulse.tools.lure.LureSlots.equip(target, st)) {
+            c.getSource().sendFailure(Component.literal("[Tools] Emplacement Leurre introuvable (Accessories absent ou datapack non chargé)."));
+            return 0;
+        }
+        if (!previous.isEmpty() && !target.getInventory().add(previous)) target.drop(previous, false);
+        c.getSource().sendSuccess(() -> Component.literal("[Tools] ").append(st.getHoverName()).append(" équipé sur " + target.getGameProfile().getName() + ".")
+                .withStyle(ChatFormatting.GREEN), true);
+        return 1;
+    }
+
+    private static int lureInfo(CommandContext<CommandSourceStack> c) throws CommandSyntaxException {
+        ServerPlayer target = EntityArgument.getPlayer(c, "joueur");
+        var active = fr.cobblepulse.tools.lure.LureTicker.active(target.getUUID());
+        if (active.isEmpty()) {
+            c.getSource().sendSuccess(() -> Component.literal("[Tools] Aucun leurre actif sur " + target.getGameProfile().getName() + "."), false);
+            return 0;
+        }
+        for (var a : active) {
+            c.getSource().sendSuccess(() -> Component.literal("[Tools] " + target.getGameProfile().getName() + " : ")
+                    .append(new ItemStack(fr.cobblepulse.tools.lure.LureContent.ITEMS.get(a.def().key())).getHoverName())
+                    .append(" (" + fr.cobblepulse.tools.lure.LureItem.power(a.def(), a.entry()) + ", " + fr.cobblepulse.tools.lure.LureItem.clock(a.remaining()) + ")"), false);
+        }
+        return active.size();
     }
 
     private static int giveWand(CommandSourceStack src, ServerPlayer target) {

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_silver_pendant"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "cobblemon:oran_berry"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "cobblemon:metal_powder"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_egg_group_ditto_weak",
+    "count": 1
+  }
+}

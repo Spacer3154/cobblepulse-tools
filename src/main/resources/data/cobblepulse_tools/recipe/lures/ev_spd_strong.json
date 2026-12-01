@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_gold_pendant"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "item": "cobblemon:sitrus_berry"
+    },
+    {
+      "item": "cobblemon:grepa_berry"
+    },
+    {
+      "item": "cobblemon:grepa_berry"
+    },
+    {
+      "item": "cobblemon:power_band"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_ev_spd_strong",
+    "count": 1
+  }
+}

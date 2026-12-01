@@ -53,6 +53,7 @@ public final class ToolsNet {
         o.addProperty("speed", ToolsConfig.get().movement_plate_speed);
         o.addProperty("centering", ToolsConfig.get().movement_plate_centering);
         o.addProperty("elevator_max", ToolsConfig.get().elevator_max_distance);
+        o.add("lures", fr.cobblepulse.tools.lure.LuresConfig.toJson());
         send(p, "config", o);
     }
 

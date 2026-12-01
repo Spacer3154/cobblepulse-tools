@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cobblepulse_tools:empty_silver_pendant"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "cobblemon:oran_berry"
+    },
+    {
+      "item": "cobblemon:starf_berry"
+    },
+    {
+      "item": "cobblemon:lansat_berry"
+    },
+    {
+      "item": "cobblemon:great_ball"
+    }
+  ],
+  "result": {
+    "id": "cobblepulse_tools:lure_shiny_weak",
+    "count": 1
+  }
+}
