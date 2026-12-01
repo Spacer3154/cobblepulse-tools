@@ -43,6 +43,20 @@ jobs:
           for j in build/libs/*.jar; do case "$j" in *-sources.jar) ;; *) cp "$j" out/ ;; esac; done 2>/dev/null || true
           exit 0
 
+      - name: Export compile classpath (branche ci-deps)
+        if: steps.build.outputs.status == '0'
+        run: |
+          mkdir -p deps-out
+          find .gradle ~/.gradle -path '*remapped*' -name '*.jar' 2>/dev/null | grep -iE 'accessories|owo|architectury|mega' | while read j; do cp "$j" deps-out/; done
+          ls -la deps-out > out/deps-export.txt
+          cd deps-out
+          git init -q -b ci-deps
+          git config user.name "tools-ci"
+          git config user.email "ci@users.noreply.github.com"
+          git add -A
+          git commit -qm "Classpath ${GITHUB_SHA}" || true
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" ci-deps || true
+
       - name: Server self-tests
         if: steps.build.outputs.status == '0'
         timeout-minutes: 30

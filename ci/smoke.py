@@ -24,14 +24,12 @@ def log(msg):
 
 os.makedirs(os.path.join(SRV, "mods"), exist_ok=True)
 modrinth = json.load(open(os.path.join(DISC, "modrinth.json")))
-for slug, ver in {"fabric-api": None, "fabric-language-kotlin": None, "luckperms": None, "cobblemon": "1.8.4"}.items():
-    pick = next((v for v in modrinth.get(slug) or [] if ver is None or ver in v["version_number"]), None)
-    if not pick:
-        log(f"!! missing {slug}")
-        continue
-    f = [f for f in pick["files"] if f["primary"]] or pick["files"]
-    open(os.path.join(SRV, "mods", f[0]["filename"]), "wb").write(get(f[0]["url"]))
-    log(f"mod {slug} {pick['version_number']}")
+for p in modrinth.get("picks", []):
+    try:
+        open(os.path.join(SRV, "mods", p["filename"]), "wb").write(get(p["url"]))
+        log(f"mod {p['slug']} {p['version']}")
+    except Exception as e:
+        log(f"!! {p['slug']} : {e}")
 for j in [j for j in glob.glob("build/libs/*.jar") if not j.endswith("-sources.jar")]:
     shutil.copy(j, os.path.join(SRV, "mods"))
     log("mod tools " + j)

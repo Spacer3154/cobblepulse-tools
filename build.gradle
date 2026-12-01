@@ -36,6 +36,11 @@ dependencies {
 
     // Integration optionnelle (presente sur le serveur, non embarquee)
     compileOnly "net.luckperms:api:${project.luckperms_api_version}"
+
+    // Accessories (emplacement « Leurre ») : jar telecharge par ci/discover.py depuis Modrinth
+    if (file('ci-libs/accessories.jar').exists()) {
+        modCompileOnly files('ci-libs/accessories.jar')
+    }
 }
 
 processResources {
